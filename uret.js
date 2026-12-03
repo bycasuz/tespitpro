@@ -43,6 +43,27 @@ const isletme = () => ({
   makesOffer: F.hizmetler.map((n) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
 });
 
+// ---- Müşteri Avcısı düzeltmelerini koru ----
+// Müşteri Avcısı (web-duzelt) docs/ sayfalarına <!-- MA:x --> ... <!-- /MA:x --> blokları ve <!-- MA:meta --> işareti yazar.
+// Günlük yeniden üretim bunları silmesin: bloklar aynı bölgeye (head / gövde sonu) geri konur, MA:meta varsa eski başlık+açıklama kalır.
+function koru(eski, yeni) {
+  if (!eski) return yeni;
+  const ekle = (html, blok, re) => { const m = re.exec(html); return m ? html.slice(0, m.index) + blok + "\n" + html.slice(m.index) : html; };
+  for (const m of eski.matchAll(/<!-- MA:(\w+) -->[\s\S]*?<!-- \/MA:\1 -->/g)) {
+    if (yeni.includes(`<!-- MA:${m[1]} -->`)) continue;
+    if (m[1] === "schema")   // iki çelişkili LocalBusiness olmasın: üreticinin kendi işletme şemasını çıkar
+      yeni = yeni.replace(/<script[^>]+ld\+json[^>]*>[\s\S]*?<\/script>/gi, (x) => (/"@type":\s*"(LocalBusiness|Plumber|HomeAndConstructionBusiness)"/.test(x) ? "" : x));
+    yeni = m.index < eski.search(/<\/head>/i) ? ekle(yeni, m[0], /<\/head>/i) : ekle(yeni, m[0], /<\/main>|<footer[\s>]|<\/body>/i);
+  }
+  if (eski.includes("<!-- MA:meta -->")) {
+    const t = /<title[^>]*>[\s\S]*?<\/title>/i.exec(eski), d = /<meta[^>]+name=["']description["'][^>]*>/i.exec(eski);
+    if (t) yeni = yeni.replace(/<title[^>]*>[\s\S]*?<\/title>/i, () => t[0]);
+    if (d) yeni = yeni.replace(/<meta[^>]+name=["']description["'][^>]*>/i, () => d[0]);
+    yeni = yeni.replace(/<\/head>/i, "<!-- MA:meta -->\n</head>");
+  }
+  return yeni;
+}
+
 // ---- Ortak bölümler ----
 const SSS_ORTAK = J.sssOrtak;
 
@@ -322,7 +343,11 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   }
   const CIKIS = path.join(__dirname, "docs");
   fs.mkdirSync(CIKIS, { recursive: true });
-  for (const s of SAYFALAR) fs.writeFileSync(path.join(CIKIS, s.dosya), ust(s) + hero(s) + s.govde(s) + alt());
+  for (const s of SAYFALAR) {
+    const f = path.join(CIKIS, s.dosya);
+    let eski = null; try { eski = fs.readFileSync(f, "utf8"); } catch {}
+    fs.writeFileSync(f, koru(eski, ust(s) + hero(s) + s.govde(s) + alt()));
+  }
   fs.copyFileSync(path.join(__dirname, "style.css"), path.join(CIKIS, "style.css"));
   fs.writeFileSync(path.join(CIKIS, "logo.svg"), IK.logo.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ').replace(' aria-hidden="true"', ""));
   const bugun = new Date().toISOString().slice(0, 10);
