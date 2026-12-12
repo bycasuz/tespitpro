@@ -1,3 +1,14 @@
 User-agent: *
 Allow: /
-Sitemap: https://bycasuz.github.io/tespitpro/sitemap.xml
+
+# Yapay zekâ arama botlarına izin (GEO)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
