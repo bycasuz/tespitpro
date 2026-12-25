@@ -1,4 +1,4 @@
-// TespitPro statik site üretici: `node uret.js` -> docs/
+// Tespit Pro statik site üretici: `node uret.js` -> docs/
 // İçerik: icerik.json (tek kaynak). Google İşletme verisi (puan, yorum sayısı, yorumlar) her derlemede Places API'den tazelenir.
 const fs = require("fs"), path = require("path");
 const J = JSON.parse(fs.readFileSync(path.join(__dirname, "icerik.json"), "utf8"));
@@ -32,14 +32,14 @@ const resim = (ad, alt, { genis = "(max-width:980px) 100vw, 50vw", oncelik = fal
 // ---- Schema ----
 const isletme = () => ({
   "@context": "https://schema.org", "@type": "Plumber", "@id": SITE + "#isletme",
-  name: F.ad, slogan: F.slogan, url: SITE, telephone: TEL,
+  name: F.ad, alternateName: F.digerAd, slogan: F.slogan, url: SITE, telephone: TEL,
   image: [SITE + "img/og.jpg", SITE + "img/termal-duvar-1600.webp"], logo: SITE + "logo.svg",
   description: F.tanitim,
   address: { "@type": "PostalAddress", streetAddress: F.adresKisa, addressLocality: F.ilce, addressRegion: F.il, postalCode: F.postaKodu, addressCountry: "TR" },
   geo: { "@type": "GeoCoordinates", latitude: F.enlem, longitude: F.boylam },
   openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" }],
   areaServed: F.alanlar.map((n) => ({ "@type": "Place", name: n + ", İstanbul" })),
-  hasMap: MAPS, sameAs: [MAPS],
+  hasMap: MAPS, sameAs: [MAPS, "https://yandex.com.tr/maps/org/134085616286"],
   makesOffer: F.hizmetler.map((n) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
 });
 
@@ -86,12 +86,12 @@ const ust = (s) => `<!doctype html>
 ${s.ekSema || ""}
 <script type="application/ld+json">${JSON.stringify(isletme())}</script>
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: s.sss.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>
-${s.dosya === "index.html" ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "TespitPro", item: SITE }, { "@type": "ListItem", position: 2, name: s.h1, item: SITE + s.dosya }] })}</script>`}
+${s.dosya === "index.html" ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Tespit Pro", item: SITE }, { "@type": "ListItem", position: 2, name: s.h1, item: SITE + s.dosya }] })}</script>`}
 </head><body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <div class="duyuru"><span class="canli" aria-hidden="true"></span>Merkez: Şirinevler · 7/24 su kaçağı tespiti</div>
 <header class="ust" id="ust"><div class="kap">
-<a class="logo" href="index.html" aria-label="TespitPro ana sayfa">${IK.logo}<span>Tespit<b>pro</b></span></a>
+<a class="logo" href="index.html" aria-label="Tespit Pro ana sayfa">${IK.logo}<span>Tespit<b>pro</b></span></a>
 <nav class="menu" aria-label="Ana menü"><a href="index.html#yontem">Nasıl buluyoruz</a><a href="index.html#galeri">Sahadan</a><a href="index.html#yorumlar">Yorumlar</a><a href="index.html#bolgeler">Bölgeler</a><a href="index.html#sss">SSS</a><a href="#talep">Talep oluştur</a></nav>
 <a class="btn btn-ana" href="tel:${TEL}">${IK.tel}<span>${TEL_GOR}</span></a>
 </div></header>
@@ -226,7 +226,7 @@ const bolgeler = `<section class="bolum" id="bolgeler" aria-labelledby="h-bas" s
 <div class="bolge"><nav class="bolge-liste" aria-label="Bölge sayfaları">
 ${J.bolgeler.map((b) => b.sayfa ? `<a href="${b.sayfa}">${b.ad}<small>Su kaçağı tespiti ${IK.ok}</small></a>` : `<span>${b.ad}<small>Hizmet veriyoruz</small></span>`).join("\n")}
 </nav>
-<div class="harita"><iframe loading="lazy" title="TespitPro konumu, Şirinevler" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${F.enlem},${F.boylam}&z=15&output=embed"></iframe></div>
+<div class="harita"><iframe loading="lazy" title="Tespit Pro konumu, Şirinevler" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${F.enlem},${F.boylam}&z=15&output=embed"></iframe></div>
 </div></div></section>`;
 
 const sss = (l) => `<section class="bolum" id="sss" aria-labelledby="q-bas" style="padding-top:0"><div class="kap">
@@ -242,7 +242,7 @@ const kapanis = `<section class="kapanis"><div class="kap"><div class="kutu">
 const WA_BASE = WA.split("?")[0] + "?text=";
 const SOHBET = `<button class="sohbet-ac" id="sohbetAc" type="button" aria-expanded="false" aria-controls="sohbet">${IK.wa}<span>7/24 WhatsApp · Fotoğraf gönderin</span></button>
 <section class="sohbet" id="sohbet" role="dialog" aria-labelledby="sh-bas" hidden>
-<header class="sohbet-bas"><div><strong id="sh-bas">TespitPro</strong><span class="sohbet-durum"><span class="nokta"></span>7/24 çevrimiçi</span></div><button class="sohbet-kapat" id="sohbetKapat" type="button" aria-label="Sohbeti kapat">×</button></header>
+<header class="sohbet-bas"><div><strong id="sh-bas">Tespit Pro</strong><span class="sohbet-durum"><span class="nokta"></span>7/24 çevrimiçi</span></div><button class="sohbet-kapat" id="sohbetKapat" type="button" aria-label="Sohbeti kapat">×</button></header>
 <div class="sohbet-govde" id="shGovde" aria-live="polite"><div class="balon gelen">Merhaba! Su kaçağı belirtinizi yazın, WhatsApp'tan ekibimize iletelim.</div></div>
 <div class="hizli">${["Alt kata su iniyor", "Su faturam yüksek", "Duvarda nem var", "Randevu almak istiyorum"].map((t) => `<button type="button">${t}</button>`).join("")}</div>
 <form class="sohbet-form" id="shForm"><label class="sr" for="shMetin">Mesajınız</label><textarea id="shMetin" rows="2" maxlength="400" placeholder="Mesajınızı yazın"></textarea><button class="btn btn-wa" type="submit">Gönder</button></form>
@@ -303,7 +303,7 @@ const alt = () => `</main>
 <div><a class="logo" href="index.html">${IK.logo}<span>Tespit<b>pro</b></span></a><p>Kırmadan su kaçağı tespiti ve noktasal onarım.<br>${ADRES}</p><p style="margin-top:10px"><a href="tel:${TEL}">${TEL_GOR}</a> · Her gün 24 saat</p></div>
 <div><h3>Bölgeler</h3><ul>${J.bolgeler.filter((b) => b.sayfa).map((b) => `<li><a href="${b.sayfa}">${b.ad} su kaçağı tespiti</a></li>`).join("")}<li><a href="su-kacagi-rehberi.html">Su kaçağı rehberi</a></li></ul></div>
 <div><h3>Google</h3><ul><li><a href="${MAPS}">Haritalar'da yol tarifi</a></li><li><a href="${MAPS}">Google yorumları (${puanY()} ★)</a></li><li><a href="${YORUM_YAZ}">Yorum yazın</a></li></ul></div>
-<p class="telif">© ${new Date().getFullYear()} TespitPro. Fotoğraflar TespitPro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
+<p class="telif">© ${new Date().getFullYear()} Tespit Pro. Fotoğraflar Tespit Pro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
 </div></footer>
 <div class="sabit"><a class="btn btn-ana" href="tel:${TEL}">${IK.tel}Ara</a><a class="btn btn-wa" href="${WA}">${IK.wa}WhatsApp</a></div>
 <script>
@@ -351,9 +351,12 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   fs.copyFileSync(path.join(__dirname, "style.css"), path.join(CIKIS, "style.css"));
   fs.writeFileSync(path.join(CIKIS, "logo.svg"), IK.logo.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ').replace(' aria-hidden="true"', ""));
   const bugun = new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(path.join(CIKIS, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${SAYFALAR.map((s) => `<url><loc>${SITE}${s.dosya === "index.html" ? "" : s.dosya}</loc><lastmod>${bugun}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
-  fs.writeFileSync(path.join(CIKIS, "llms.txt"), `# TespitPro\n\n> Bahçelievler Şirinevler merkezli kırmadan su kaçağı tespiti (termal kamera, akustik dinleme, kameralı inceleme) ve noktasal onarım. 7/24. Google puanı ${puanY()} (${G.yorum} yorum). Telefon ${TEL_GOR}. Adres: ${ADRES}.\n\n${SAYFALAR.map((s) => `- [${s.h1}](${SITE}${s.dosya === "index.html" ? "" : s.dosya})`).join("\n")}\n`);
+  // Elle tutulan ek sayfalar (docs/ içinde hazır durur, site haritasına ve llms.txt'ye eklenir)
+  const EK = (J.ekSayfalar || []).filter((x) => fs.existsSync(path.join(CIKIS, x.dosya)));
+  const HEPSI = [...SAYFALAR, ...EK];
+  fs.writeFileSync(path.join(CIKIS, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${HEPSI.map((s) => `<url><loc>${SITE}${s.dosya === "index.html" ? "" : s.dosya}</loc><lastmod>${bugun}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+  fs.writeFileSync(path.join(CIKIS, "llms.txt"), `# ${F.ad}\n\n> ${F.tanitim}\n\nDiğer yazımlar: ${F.digerAd.join(", ")}. Araç arıza tespit cihazı (OBD) satan aynı adlı markayla ilgisi yoktur.\n\n## İletişim\n- Telefon: ${TEL_GOR}\n- Adres: ${ADRES}\n- Çalışma saatleri: her gün 24 saat\n- Google Haritalar: ${MAPS}\n\n## Hizmetler\n${F.hizmetler.map((h) => "- " + h).join("\n")}\n\n## Hizmet bölgeleri\n${F.alanlar.join(", ")} (İstanbul)\n\n## Sık sorulanlar\n${SSS_ORTAK.map(([q, a]) => `### ${q}\n${a}`).join("\n\n")}\n\n## Sayfalar\n${HEPSI.map((s) => `- [${s.h1}](${SITE}${s.dosya === "index.html" ? "" : s.dosya})`).join("\n")}\n`);
   fs.writeFileSync(path.join(CIKIS, ".nojekyll"), "");
   fs.writeFileSync(path.join(CIKIS, INDEXNOW + ".txt"), INDEXNOW);
   console.log("Yazıldı:", SAYFALAR.length, "sayfa | Google:", puanY(), "puan,", G.yorum, "yorum,", (G.yorumlar || []).length, "yorum metni");

@@ -1,6 +1,7 @@
 {
   "firma": {
-    "ad": "TespitPro",
+    "ad": "Tespit Pro su kaçağı tespiti",
+    "digerAd": ["TespitPro", "Tespit Pro"],
     "slogan": "Kaçağı var, biz buluruz!",
     "site": "https://bycasuz.github.io/tespitpro/",
     "tel": "+905413730069",
@@ -41,13 +42,13 @@
     {
       "tip": "ana",
       "dosya": "index.html",
-      "baslik": "TespitPro | Kırmadan Su Kaçağı Tespiti · Bahçelievler, Şirinevler · 7/24",
+      "baslik": "Tespit Pro | Kırmadan Su Kaçağı Tespiti · Bahçelievler, Şirinevler · 7/24",
       "aciklama": "Termal kamera ve akustik dinleme ile kırmadan su kaçağı tespiti, noktasal onarım. Bahçelievler, Şirinevler, Esenler · 7/24 · 0541 373 00 69.",
       "h1": "Kırmadan su kaçağı tespiti",
       "heroBaslik": "Kaçağı var,<br><em>biz buluruz.</em>",
       "giris": "Su kaçağını termal kamera ve akustik dinlemeyle kırmadan buluyor, yalnızca o noktayı açıp onarıyoruz. Gece gündüz, haftanın her günü.",
       "heroFoto": "akustik-banyo",
-      "heroAlt": "TespitPro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
+      "heroAlt": "Tespit Pro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
       "bolge": null,
       "paragraflar": [],
       "mahalleler": [],
@@ -56,7 +57,7 @@
     {
       "tip": "bolge",
       "dosya": "bahcelievler-su-kacagi-tespiti.html",
-      "baslik": "Bahçelievler Su Kaçağı Tespiti | Kırmadan, 7/24 · TespitPro",
+      "baslik": "Bahçelievler Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
       "aciklama": "Bahçelievler'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
       "h1": "Bahçelievler su kaçağı tespiti",
       "heroBaslik": "Bahçelievler'de<br><em>su kaçağı tespiti.</em>",
@@ -91,7 +92,7 @@
     {
       "tip": "bolge",
       "dosya": "sirinevler-su-kacagi-tespiti.html",
-      "baslik": "Şirinevler Su Kaçağı Tespiti | Mahallenizdeyiz · TespitPro",
+      "baslik": "Şirinevler Su Kaçağı Tespiti | Mahallenizdeyiz · Tespit Pro",
       "aciklama": "Şirinevler'de kırmadan su kaçağı tespiti ve noktasal onarım. Merkezimiz Yeşilbağ Sokak'ta; 7/24 · 0541 373 00 69.",
       "h1": "Şirinevler su kaçağı tespiti",
       "heroBaslik": "Şirinevler'de<br><em>mahallenizdeyiz.</em>",
@@ -120,7 +121,7 @@
     {
       "tip": "bolge",
       "dosya": "esenler-su-kacagi-tespiti.html",
-      "baslik": "Esenler Su Kaçağı Tespiti | Kırmadan, 7/24 · TespitPro",
+      "baslik": "Esenler Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
       "aciklama": "Esenler'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, alt kata su sızması ve noktasal onarım. 7/24 · 0541 373 00 69.",
       "h1": "Esenler su kaçağı tespiti",
       "heroBaslik": "Esenler'de<br><em>su kaçağı tespiti.</em>",
@@ -150,7 +151,7 @@
       "foto": "akustik-banyo",
       "baslik": "Kaçağı var,<br><em>biz buluruz.</em>",
       "metin": "Su kaçağını termal kamera ve akustik dinlemeyle kırmadan buluyor, yalnızca o noktayı açıp onarıyoruz. Gece gündüz, haftanın her günü.",
-      "alt": "TespitPro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
+      "alt": "Tespit Pro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
       "sekme": "AKUSTİK",
       "etiket": "AKUSTİK DİNLEME"
     },
@@ -455,12 +456,13 @@
   "rehberSayfa": {
     "tip": "rehber",
     "dosya": "su-kacagi-rehberi.html",
-    "baslik": "Su Kaçağı Rehberi | Belirtiler, ilk adımlar, tespit · TespitPro",
+    "baslik": "Su Kaçağı Rehberi | Belirtiler, ilk adımlar, tespit · Tespit Pro",
     "aciklama": "Sayaç testi, alt kata su inmesi, termal kamera ve akustik dinleme hakkında kısa rehber. Kırmadan su kaçağı tespiti · 0541 373 00 69.",
     "h1": "Su kaçağı rehberi",
     "giris": "Kaçağın belirtileri, ilk yapılacaklar ve tespit yöntemleri hakkında kısa, açık yazılar. Fiyat içermez; bilgi amaçlıdır.",
     "heroFoto": "termal-ekran",
     "heroAlt": "Termal kamera ekranında kaçak bölgesi görülüyor",
     "sssEk": []
-  }
+  },
+  "ekSayfalar": [{"dosya": "tesisatci.html", "h1": "Bahçelievler ve Şirinevler Tesisatçı"}, {"dosya": "bakirkoy-su-kacagi-tespiti.html", "h1": "Bakırköy Su Kaçağı Tespiti"}, {"dosya": "bagcilar-su-kacagi-tespiti.html", "h1": "Bağcılar Su Kaçağı Tespiti"}]
 }

@@ -1,39 +1,48 @@
-# TespitPro
+# Tespit Pro su kaçağı tespiti
 
-> TespitPro, Bahçelievler Şirinevler merkezli su kaçağı tespiti ve tesisat firmasıdır.
+> Bahçelievler Şirinevler merkezli; termal kamera, akustik dinleme ve kamerayla kırmadan su kaçağı tespiti ve noktasal onarım. 7/24 hizmet.
+
+Diğer yazımlar: TespitPro, Tespit Pro. Araç arıza tespit cihazı (OBD) satan aynı adlı markayla ilgisi yoktur.
 
 ## İletişim
 - Telefon: 0541 373 00 69
-- Adres: Şirinevler Mah. Kazım Karabekir Cad. Yeşilbağ Sk. No:11/A, Bahçelievler, İstanbul
-- Web: https://bycasuz.github.io/
-- Google Haritalar: https://maps.google.com/maps?cid=11539754779874183849
+- Adres: Şirinevler Mah. Kazım Karabekir Cad. Yeşilbağ Sk. No:11/A, 34188 Bahçelievler / İstanbul
+- Çalışma saatleri: her gün 24 saat
+- Google Haritalar: https://maps.google.com/?cid=11539754779874183849
 
-## Hizmet
-- Kategori: Tesisatçı
-- Hizmet bölgesi: Bahçelievler ve çevresi
-- su kaçağı tespiti
-- kırmadan su kaçak tespit
-- su kaçak tespit
-- sıhhi tesisat ustası
-- ev tesisatı
-- işyeri tesisatı
-- tesisatçı
-- Su kaçağı bulma
-- Su tesisatçısı
-- Su kaçak
-- Su kaçağı
-- Cihazla su kaçağı bulma
-- Kameralı tesisatçı
-- Kameralı su kaçak tespiti
-- Kameralı
-- Şirinevler tesisatçı
+## Hizmetler
+- Kırmadan su kaçağı tespiti
 - Termal kamera ile su kaçağı tespiti
-- Yerden ısıtma kaçak tespiti
-- Alt kata su sızıntısı tespiti
-- Kalorifer ve petek hattı kaçak tespiti
+- Akustik dinleme ile su kaçağı tespiti
+- Kameralı gider ve boru inceleme
+- Noktasal su kaçağı onarımı
+- Tıkanıklık açma
 
-## Çalışma saatleri
-- Paz, Pzt, Sal, Çar, Per, Cum, Cmt: 00:00-23:59
+## Hizmet bölgeleri
+Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar (İstanbul)
+
+## Sık sorulanlar
+### Su kaçağı olduğunu nasıl anlarım?
+En sık işaretler: su faturasının sebepsiz yükselmesi, bütün musluklar kapalıyken sayacın dönmesi, alt kata su inmesi, duvarda veya zeminde nem, kabarma ve küf lekesi.
+
+### Kırmadan tespit nasıl yapılıyor?
+Termal kamerayla duvar ve zemindeki ısı farkını, akustik dinleme cihazıyla borudaki kaçağın sesini takip ediyoruz; gerekirse gider ve borulara kamerayla bakıyoruz. Kaçağın noktası kesinleşmeden hiçbir yeri kırmıyoruz.
+
+### Onarım için ne kadar yer açılıyor?
+Yalnızca kaçağın olduğu nokta açılıyor. Bütün banyoyu veya mutfağı kırmak gerekmiyor; onarımdan sonra alanı temiz bırakıyoruz.
+
+### Gece ya da hafta sonu geliyor musunuz?
+Evet, haftanın 7 günü 24 saat çalışıyoruz. Alt kata su iniyorsa önce ana vanayı kapatın, sonra bizi arayın.
+
+### Tespitten sonra tamiri de siz mi yapıyorsunuz?
+Evet. Kaçağın yerini size gösteriyoruz; onayınızla aynı ekip onarımı yapıyor.
 
 ## Sayfalar
-- [Ana sayfa](https://bycasuz.github.io/)
+- [Kırmadan su kaçağı tespiti](https://bycasuz.github.io/tespitpro/)
+- [Bahçelievler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/bahcelievler-su-kacagi-tespiti.html)
+- [Şirinevler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/sirinevler-su-kacagi-tespiti.html)
+- [Esenler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/esenler-su-kacagi-tespiti.html)
+- [Su kaçağı rehberi](https://bycasuz.github.io/tespitpro/su-kacagi-rehberi.html)
+- [Bahçelievler ve Şirinevler Tesisatçı](https://bycasuz.github.io/tespitpro/tesisatci.html)
+- [Bakırköy Su Kaçağı Tespiti](https://bycasuz.github.io/tespitpro/bakirkoy-su-kacagi-tespiti.html)
+- [Bağcılar Su Kaçağı Tespiti](https://bycasuz.github.io/tespitpro/bagcilar-su-kacagi-tespiti.html)
