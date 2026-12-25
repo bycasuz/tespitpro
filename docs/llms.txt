@@ -23,7 +23,7 @@ Diğer yazımlar: TespitPro, Tespit Pro. Araç arıza tespit cihazı (OBD) satan
 - Sıhhi tesisat tamiri
 
 ## Hizmet bölgeleri
-Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar, Küçükçekmece (İstanbul)
+Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar, Küçükçekmece, İstanbul Avrupa Yakası (İstanbul)
 
 ## Sık sorulanlar
 ### Su kaçağı olduğunu nasıl anlarım?
@@ -49,6 +49,15 @@ Ana vanayı kapatın ve ıslanan bölgedeki elektrikli cihazları kullanmayın. 
 
 ### Banyonun tamamını kırmak gerekir mi?
 Boru kaçağında genellikle gerekmez; yalnızca kaçağın olduğu nokta açılır. Sorun zemin yalıtımındaysa daha geniş bir çalışma gerekebilir, bunu tespitten sonra açıkça söylüyoruz.
+
+### Alt kata su sızması neden olur?
+En sık nedenler temiz su borusundaki kaçak, gider borusu veya sifon bağlantısındaki sızıntı, kalorifer hattı ve banyo zeminindeki yalıtım bozulmasıdır. Hangisi olduğu cihazla ayrılır.
+
+### Alt kata su sızmasının masrafını kim öder?
+Genellikle kaynağa bakılır. Sızıntı bir dairenin kendi tesisatındaysa o dairenin, ortak kolon veya ana hattaysa apartmanın gideri olarak değerlendirilir. Kiracı ve ev sahibi arasındaki paylaşım ayrıca sözleşmeye ve arızanın nedenine bağlıdır. Anlaşmazlık varsa bir avukata danışın.
+
+### Sigorta su kaçağı hasarını karşılar mı?
+Poliçenize bağlıdır. Konut sigortalarında bu konu genellikle "dahili su" teminatı altında yer alır. Onarıma başlamadan önce sigortanızı arayın ve ıslanan yerlerin fotoğrafını çekin.
 
 ### Kombi neden sürekli su eksiltir?
 En sık nedenler ısıtma hattındaki bir kaçak, petek vanası sızıntısı veya kombinin genleşme tankı ve emniyet ventili sorunlarıdır. Görünürde ıslaklık yoksa hattı cihazla taratmak gerekir.
@@ -77,6 +86,15 @@ Evet. Su zemin altına, toprağa veya gidere sızıyor olabilir. Bu tür gizli k
 ### Kaçağın yerini kırmadan bulabilir misiniz?
 Çoğu durumda evet. Akustik dinleme ve termal kamerayla yerini belirliyor, onarım için yalnızca o noktayı açıyoruz.
 
+### Su kaçağı tespiti ne kadar?
+Tek bir sabit fiyat yoktur; hattın türüne, alanın büyüklüğüne ve onarım gerekip gerekmediğine göre değişir. Belirtiyi anlatmanız için 0541 373 00 69 numarasını arayabilirsiniz.
+
+### Tespit ve tamir ücreti aynı mı?
+Hayır, ikisi ayrı işlerdir. Önce kaçağın yeri bulunur ve size gösterilir. Onarım sizin onayınızla yapılır.
+
+### Su kaçağı tespiti nasıl yapılır?
+Sıcak su ve ısıtma hatları termal kamerayla taranır, basınçlı borular akustik cihazla dinlenir, giderlere kamerayla bakılır. Yer kesinleşince yalnızca o nokta açılır.
+
 ### Tespit Pro su kaçağı tespiti nerede?
 Şirinevler Mah. Kazım Karabekir Cad. Yeşilbağ Sk. No:11/A, Bahçelievler, İstanbul. İş müşterinin adresinde yapılır; gelmeden önce arayın.
 
@@ -95,7 +113,9 @@ Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kul
 - [Yerden ısıtma ve kalorifer kaçak tespiti](https://tespitprosukacagi.com.tr/yerden-isitma-kalorifer-kacak-tespiti.html)
 - [Tıkanıklık açma ve kameralı gider görüntüleme](https://tespitprosukacagi.com.tr/tikaniklik-acma-kamerali-gider-goruntuleme.html)
 - [Su faturası yüksek geldi, kaçak var mı?](https://tespitprosukacagi.com.tr/su-faturasi-yuksek-geldi.html)
+- [Su kaçağı tespiti fiyatı](https://tespitprosukacagi.com.tr/su-kacagi-tespiti-fiyati.html)
 - [Tespit Pro su kaçağı tespiti hakkında](https://tespitprosukacagi.com.tr/hakkimizda.html)
+- [Gizlilik ve çerezler](https://tespitprosukacagi.com.tr/gizlilik.html)
 - [Su kaçağı rehberi](https://tespitprosukacagi.com.tr/su-kacagi-rehberi.html)
 - [Bahçelievler ve Şirinevler Tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
 - [Bakırköy Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)

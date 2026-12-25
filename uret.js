@@ -85,7 +85,7 @@ const ust = (s) => `<!doctype html>
 <link rel="stylesheet" href="style.css">
 ${s.ekSema || ""}
 <script type="application/ld+json">${JSON.stringify(isletme())}</script>
-<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: s.sss.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>
+${!s.sss.length ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: s.sss.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>`}
 ${s.dosya === "index.html" ? "" : `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Tespit Pro", item: SITE }, { "@type": "ListItem", position: 2, name: s.h1, item: SITE + s.dosya }] })}</script>`}
 </head><body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -229,6 +229,22 @@ ${J.bolgeler.map((b) => b.sayfa ? `<a href="${b.sayfa}">${b.ad}<small>Su kaçağ
 <div class="harita"><iframe loading="lazy" title="Tespit Pro konumu, Şirinevler" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${F.enlem},${F.boylam}&z=15&output=embed"></iframe></div>
 </div></div></section>`;
 
+const medya = `<section class="bolum" id="videolar" aria-labelledby="v-bas"><div class="kap">
+<div class="bolum-bas"><h2 id="v-bas">${J.medya.baslik}</h2><p>${J.medya.giris}</p></div>
+<div class="medya">
+${J.medya.videolar.map((v) => `<figure><video controls muted playsinline preload="none" poster="img/video-${v.dosya}.webp" aria-label="${esc(v.ad)}"><source src="video/${v.dosya}.mp4" type="video/mp4"></video><figcaption><strong>${v.ad}</strong>${v.metin}</figcaption></figure>`).join("\n")}
+</div>
+<div class="medya medya-foto">
+${J.medya.fotolar.map((f) => `<figure>${resim(f.foto, f.alt, { genis: "(max-width:700px) 50vw, 25vw" })}<figcaption><strong>${f.etiket}</strong></figcaption></figure>`).join("\n")}
+</div></div></section>`;
+const videoSema = J.medya.videolar.map((v) => `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "VideoObject", name: v.ad, description: v.metin, thumbnailUrl: SITE + "img/video-" + v.dosya + ".webp", contentUrl: SITE + "video/" + v.dosya + ".mp4", uploadDate: J.medya.tarih + "T12:00:00+03:00", duration: v.sure, publisher: { "@id": SITE + "#isletme" } })}</script>`).join("\n");
+const OLCUM = `<div class="cerez" id="cerez" role="region" aria-label="Çerez izni" hidden><p>Siteyi iyileştirmek için Google Analytics çerezi kullanmak istiyoruz. <a href="gizlilik.html">Ayrıntılar</a></p><div><button class="btn btn-hayalet" type="button" data-izin="hayir">Reddet</button><button class="btn btn-lacivert" type="button" data-izin="evet">Kabul et</button></div></div>
+<script>(function(){var ID="${F.ga}",k="cerezIzni",d=document,c=d.getElementById("cerez"),v=null;try{v=localStorage.getItem(k)}catch(e){}
+function yukle(){if(window.gtag)return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",ID);var s=d.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;d.head.appendChild(s)}
+if(v==="evet")yukle();else if(v!=="hayir")c.hidden=false;
+c.addEventListener("click",function(e){var b=e.target.closest("[data-izin]");if(!b)return;var x=b.dataset.izin;try{localStorage.setItem(k,x)}catch(e){}c.hidden=true;if(x==="evet")yukle();else if(window.gtag){window["ga-disable-"+ID]=true}});
+var z=d.getElementById("izinDegistir");if(z)z.addEventListener("click",function(){c.hidden=false});
+d.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a||!window.gtag)return;var h=a.getAttribute("href");if(h.indexOf("tel:")===0)gtag("event","telefon_tiklama",{sayfa:location.pathname});else if(h.indexOf("https://wa.me")===0)gtag("event","whatsapp_tiklama",{sayfa:location.pathname})})})();</script>`;
 const HIZMETLER = J.sayfalar.filter((s) => s.tip === "hizmet");
 const hizmetler = (haric) => `<section class="bolum" id="hizmetler" aria-labelledby="hz-bas" style="padding-top:0"><div class="kap">
 <div class="bolum-bas"><h2 id="hz-bas">Hizmetlerimiz.</h2></div>
@@ -312,7 +328,7 @@ if(sb){
 const alt = () => `</main>
 <footer class="alt-bilgi"><div class="kap">
 <div><a class="logo" href="index.html">${IK.logo}<span>Tespit<b>pro</b></span></a><p>Kırmadan su kaçağı tespiti ve noktasal onarım.<br>${ADRES}</p><p style="margin-top:10px"><a href="tel:${TEL}">${TEL_GOR}</a> · Her gün 24 saat</p></div>
-<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="tesisatci.html">Tesisatçı</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li></ul></div>
+<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="tesisatci.html">Tesisatçı</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
 <div><h3>Bölgeler</h3><ul>${J.bolgeler.filter((b) => b.sayfa).map((b) => `<li><a href="${b.sayfa}">${b.ad} su kaçağı tespiti</a></li>`).join("")}<li><a href="su-kacagi-rehberi.html">Su kaçağı rehberi</a></li></ul></div>
 <div><h3>Google</h3><ul><li><a href="${MAPS}">Haritalar'da yol tarifi</a></li><li><a href="${MAPS}">Google yorumları (${puanY()} ★)</a></li><li><a href="${YORUM_YAZ}">Yorum yazın</a></li></ul></div>
 <p class="telif">© ${new Date().getFullYear()} Tespit Pro. Fotoğraflar Tespit Pro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
@@ -326,6 +342,7 @@ x.addEventListener("keydown",function(e){var k={ArrowDown:1,ArrowRight:1,ArrowUp
 </script>
 ${SOHBET}
 ${SCRIPT_B}
+${OLCUM}
 </body></html>`;
 
 const bolgeMetni = (ad, paragraflar, mahalleler) => `<section class="bolum" aria-labelledby="m-bas"><div class="kap">
@@ -339,8 +356,9 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   if (rehber) s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: ham.h1, description: ham.aciklama, image: SITE + "img/termal-ekran-1600.webp", mainEntityOfPage: SITE + ham.dosya, publisher: { "@type": "Organization", name: F.ad, logo: { "@type": "ImageObject", url: SITE + "logo.svg" } } })}</script>`;
   if (ham.tip === "hizmet") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Service", name: ham.h1, serviceType: ham.hizmet, description: ham.aciklama, url: SITE + ham.dosya, provider: { "@id": SITE + "#isletme" }, areaServed: F.alanlar.map((n) => ({ "@type": "Place", name: n + ", İstanbul" })) })}</script>`;
   if (ham.tip === "kurum") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "AboutPage", name: ham.h1, url: SITE + ham.dosya, about: { "@id": SITE + "#isletme" } })}</script>`;
-  s.govde = () => s.bolumler ? hizmetMetni(s) + sss(s.sss) + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
-    ? belirtiler + hizmetler() + yontemler + surec + galeri + rehberKart() + yorumlar() + kimlere + bolgeler + sss(SSS_ORTAK) + talepFormu() + kapanis
+  if (ham.tip === "ana") s.ekSema = videoSema;
+  s.govde = () => s.sade ? hizmetMetni(s) : s.bolumler ? hizmetMetni(s) + sss(s.sss) + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
+    ? belirtiler + hizmetler() + yontemler + surec + galeri + medya + rehberKart() + yorumlar() + kimlere + bolgeler + sss(SSS_ORTAK) + talepFormu() + kapanis
     : rehber ? rehberSayfasi(s)
     : bolgeMetni(s.bolge, s.paragraflar, s.mahalleler) + belirtiler + yontemler + yorumlar() + hizmetler() + sss(s.sss) + talepFormu() + kapanis;
   return s;
