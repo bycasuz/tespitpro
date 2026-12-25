@@ -116,11 +116,22 @@ Haftanın 7 günü 24 saat 0541 373 00 69 numarasından arayabilir veya WhatsApp
 ### Hangi cihazları kullanıyorsunuz?
 Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kullanıyoruz.
 
+### Banyoda su kaçağı fayans kırmadan bulunur mu?
+Çoğu durumda evet. Basınçlı borular dinlenir, sıcak su hattı termal kamerayla taranır, gidere kamerayla bakılır. Onarım için yalnızca kaçağın olduğu nokta açılır.
+
+### Derzleri yenilemek su kaçağını çözer mi?
+Yalnızca su derzlerden geçiyorsa çözer. Kaçak borudaysa derz yenilemek sorunu bir süre gizler, su altta akmaya devam eder.
+
+### Gömme rezervuar su kaçırıyorsa duvar kırılır mı?
+Çoğu parça, kumanda panelinin arkasındaki açıklıktan değiştirilebilir. Sorun duvar içindeki boru bağlantısındaysa o nokta açılır.
+
 ## Sayfalar
 - [Kırmadan su kaçağı tespiti](https://tespitprosukacagi.com.tr/)
 - [Bahçelievler su kaçağı tespiti](https://tespitprosukacagi.com.tr/bahcelievler-su-kacagi-tespiti.html)
 - [Şirinevler su kaçağı tespiti](https://tespitprosukacagi.com.tr/sirinevler-su-kacagi-tespiti.html)
 - [Esenler su kaçağı tespiti](https://tespitprosukacagi.com.tr/esenler-su-kacagi-tespiti.html)
+- [Bağcılar su kaçağı tespiti](https://tespitprosukacagi.com.tr/bagcilar-su-kacagi-tespiti.html)
+- [Bakırköy su kaçağı tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)
 - [Bahçelievler ve Şirinevler tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
 - [Alt kata su sızıntısı tespiti](https://tespitprosukacagi.com.tr/alt-kata-su-sizintisi-tespiti.html)
 - [Yerden ısıtma ve kalorifer kaçak tespiti](https://tespitprosukacagi.com.tr/yerden-isitma-kalorifer-kacak-tespiti.html)
@@ -128,7 +139,7 @@ Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kul
 - [Su faturası yüksek geldi, kaçak var mı?](https://tespitprosukacagi.com.tr/su-faturasi-yuksek-geldi.html)
 - [Su kaçağı tespiti fiyatı](https://tespitprosukacagi.com.tr/su-kacagi-tespiti-fiyati.html)
 - [Tespit Pro su kaçağı tespiti hakkında](https://tespitprosukacagi.com.tr/hakkimizda.html)
+- [Banyo su kaçağı tespiti](https://tespitprosukacagi.com.tr/banyo-su-kacagi-tespiti.html)
 - [Gizlilik ve çerezler](https://tespitprosukacagi.com.tr/gizlilik.html)
+- [İletişim](https://tespitprosukacagi.com.tr/iletisim.html)
 - [Su kaçağı rehberi](https://tespitprosukacagi.com.tr/su-kacagi-rehberi.html)
-- [Bakırköy Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)
-- [Bağcılar Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bagcilar-su-kacagi-tespiti.html)

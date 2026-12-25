@@ -405,3 +405,9 @@ section[id],[id="talep"],[id="sss"]{scroll-margin-top:110px}
 .cerez div{display:flex;gap:10px}
 .cerez .btn{min-height:44px;padding:0 18px;flex:1;justify-content:center}
 @media (max-width:700px){.medya{grid-template-columns:1fr}.medya-foto{grid-template-columns:1fr 1fr}.medya video{aspect-ratio:4/5}.cerez{left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));max-width:none}}
+.kisaca{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin:0}
+.kisaca div{border-top:1px solid var(--cizgi);padding:18px 0}
+.kisaca dt{font-weight:800;color:var(--lacivert);margin-bottom:4px}
+.kisaca dd{margin:0;color:var(--soluk)}
+.kisaca a{color:var(--lacivert);font-weight:700}
+@media (max-width:700px){.kisaca{grid-template-columns:1fr}}

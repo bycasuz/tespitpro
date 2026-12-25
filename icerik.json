@@ -156,6 +156,86 @@
       ]
     },
     {
+      "tip": "bolge",
+      "dosya": "bagcilar-su-kacagi-tespiti.html",
+      "baslik": "Bağcılar Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
+      "aciklama": "Bağcılar'da termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
+      "h1": "Bağcılar su kaçağı tespiti",
+      "heroBaslik": "Bağcılar'da<br><em>su kaçağı tespiti.</em>",
+      "giris": "Bağcılar'da kaçağın yerini termal kamera ve akustik dinlemeyle buluyor, yalnızca o noktayı açıyoruz. Şirinevler'den çıkıyoruz; gece ve hafta sonu da arayabilirsiniz.",
+      "heroFoto": "akustik-zemin",
+      "heroAlt": "Kulaklıklı ekip üyesi zeminde akustik cihazla su kaçağı arıyor",
+      "bolge": "Bağcılar",
+      "paragraflar": [
+        "Bağcılar'daki bir müşterimiz, evinden alt kata inen suyun yerini birkaç ustadan sonra kameralı sistemle bulduğumuzu Google yorumunda anlatıyor. Yorumun tamamını aşağıda okuyabilirsiniz.",
+        "Zemin altından geçen uzun hatlarda kaçak, suyun göründüğü yerden metrelerce uzakta olabilir. Hattı baştan sona dinleyip noktayı daraltıyoruz; yalnızca o bölge açılıyor."
+      ],
+      "mahalleler": [
+        "Güneşli",
+        "Kirazlı",
+        "Mahmutbey",
+        "Yavuz Selim",
+        "Demirkapı",
+        "Fevzi Çakmak",
+        "Kemalpaşa",
+        "Göztepe",
+        "Yıldıztepe",
+        "Bağlar",
+        "Barbaros",
+        "Yüzyıl"
+      ],
+      "sssEk": [
+        [
+          "Bağcılar'da iş yerine de geliyor musunuz?",
+          "Evet. Dükkân, atölye ve ofislerde mesai dışında da tespit yapıyoruz."
+        ],
+        [
+          "Zemin altındaki boruda kaçak kırmadan bulunur mu?",
+          "Çoğu durumda evet. Akustik cihazla ses zeminin üstünden dinlenir ve nokta daraltılır. Onarım için yalnızca o bölge açılır."
+        ]
+      ]
+    },
+    {
+      "tip": "bolge",
+      "dosya": "bakirkoy-su-kacagi-tespiti.html",
+      "baslik": "Bakırköy Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
+      "aciklama": "Bakırköy'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
+      "h1": "Bakırköy su kaçağı tespiti",
+      "heroBaslik": "Bakırköy'de<br><em>su kaçağı tespiti.</em>",
+      "giris": "Bakırköy'de kaçağın yerini termal kamera ve akustik dinlemeyle buluyor, yalnızca o noktayı açıyoruz. Şirinevler'den çıkıyoruz; gece ve hafta sonu da arayabilirsiniz.",
+      "heroFoto": "cihazlar",
+      "heroAlt": "Ekip üyesi termal kamera ve akustik dinleme cihazını hazırlıyor",
+      "bolge": "Bakırköy",
+      "paragraflar": [
+        "Yüksek katlı bloklarda su, kaçağın olduğu daireden birkaç kat aşağıda ortaya çıkabilir. Bu yüzden lekenin göründüğü daireyi değil, suyun geldiği hattı takip ediyoruz. Daire içi boru ile ortak kolon hattını ayrı ayrı kontrol ediyoruz.",
+        "Kaçak ortak hattaysa apartman yönetimiyle birlikte bakıyor, bulduğumuz noktayı yönetime de yerinde gösteriyoruz."
+      ],
+      "mahalleler": [
+        "Ataköy",
+        "Yeşilköy",
+        "Yeşilyurt",
+        "Florya",
+        "Osmaniye",
+        "İncirli",
+        "Kartaltepe",
+        "Zuhuratbaba",
+        "Sakızağacı",
+        "Cevizlik",
+        "Yenimahalle",
+        "Zeytinlik"
+      ],
+      "sssEk": [
+        [
+          "Bakırköy'e hangi saatlerde geliyorsunuz?",
+          "Haftanın 7 günü 24 saat arayabilirsiniz. Geliş süresi trafiğe göre değişir, telefonda söyleriz: 0541 373 00 69."
+        ],
+        [
+          "Kaçak ortak kolon hattındaysa ne oluyor?",
+          "Kaynağı gösteriyor ve apartman yönetimine anlatıyoruz. Ortak hattın onarımı için yönetimin onayı gerekir."
+        ]
+      ]
+    },
+    {
       "tip": "hizmet",
       "dosya": "tesisatci.html",
       "h1": "Bahçelievler ve Şirinevler tesisatçı",
@@ -214,7 +294,7 @@
       "baslik": "Alt Kata Su Sızması: Nedeni ve Kaynağının Tespiti · Tespit Pro",
       "aciklama": "Alt kata su iniyorsa kaynağını termal kamera ve akustik dinlemeyle kırmadan buluyoruz. Bahçelievler, Şirinevler ve çevresi, 7/24: 0541 373 00 69.",
       "h1": "Alt kata su sızıntısı tespiti",
-      "heroBaslik": "Alt kata su mu iniyor?<br><em>Kaynağını bulalım.</em>",
+      "heroBaslik": "Alt kata su sızması:<br><em>kaynağı nerede?</em>",
       "giris": "Önce ana vanayı kapatın, sonra bizi arayın. Suyun temiz su hattından mı, giderden mi, yoksa yalıtımdan mı geldiğini ayırıp kaçağın yerini size gösteriyoruz.",
       "heroFoto": "termal-balkon",
       "heroAlt": "Ekip üyesi termal kamerayla tesisatı tarıyor",
@@ -365,7 +445,7 @@
       "baslik": "Su Faturası Yüksek Geldi: Kaçak Nasıl Anlaşılır? · Tespit Pro",
       "aciklama": "Su faturanız sebepsiz arttıysa sayaç testiyle kaçağı evde kontrol edin. Kaçağın yerini kırmadan biz buluruz. 7/24: 0541 373 00 69.",
       "h1": "Su faturası yüksek geldi, kaçak var mı?",
-      "heroBaslik": "Faturanız sebepsiz mi arttı?<br><em>Önce sayacı test edin.</em>",
+      "heroBaslik": "Su faturası<br><em>yüksek mi geldi?</em>",
       "giris": "Tüketiminiz değişmediği halde fatura arttıysa gizli kaçak olabilir. Aşağıdaki kontrolü birkaç dakikada kendiniz yapabilirsiniz; kaçak çıkarsa yerini biz buluruz.",
       "heroFoto": "akustik-zemin",
       "heroAlt": "Kulaklıklı ekip üyesi zeminde akustik cihazla su kaçağı arıyor",
@@ -503,6 +583,54 @@
       ]
     },
     {
+      "tip": "hizmet",
+      "dosya": "banyo-su-kacagi-tespiti.html",
+      "h1": "Banyo su kaçağı tespiti",
+      "heroBaslik": "Banyo su kaçağı<br><em>tespiti.</em>",
+      "baslik": "Banyo Su Kaçağı Tespiti | Fayans Kırmadan · Tespit Pro",
+      "aciklama": "Banyoda duş, klozet, lavabo ve gömme borulardaki su kaçağını fayansları kırmadan buluyoruz. Bahçelievler ve çevresi, 7/24: 0541 373 00 69.",
+      "giris": "Duş, klozet, lavabo ve duvar içindeki boruları ayrı ayrı kontrol ediyoruz. Kaçağın yeri belli olmadan fayans kırmıyoruz.",
+      "heroFoto": "akustik-banyo",
+      "heroAlt": "Banyoda akustik dinleme cihazıyla kaçak aranıyor",
+      "hizmet": "Banyo su kaçağı tespiti",
+      "ozet": "Duş, klozet ve duvar içi boruları fayans kırmadan kontrol ediyoruz.",
+      "bolge": null,
+      "paragraflar": [],
+      "mahalleler": [],
+      "bolumler": [
+        {
+          "baslik": "Banyoda su en çok nereden kaçar?",
+          "paragraflar": [
+            "<strong>Duvar içi batarya hattı:</strong> Basınçlı olduğu için su kullanılmasa da sızar; duvarda nem ve boya kabarması yapar.",
+            "<strong>Duş gideri ve sifon:</strong> Yalnızca duş alırken ya da hemen sonra su çıkar.",
+            "<strong>Klozet bağlantısı:</strong> Klozetin çevresinde ıslaklık ve koku olur. Gömme rezervuarda sızıntı duvarın içinde kalabilir.",
+            "<strong>Derz ve yalıtım:</strong> Zemin ıslandığında su alta geçer, boruda sorun yoktur."
+          ]
+        },
+        {
+          "baslik": "Hangisi olduğunu evde nasıl daraltırsınız?",
+          "paragraflar": [
+            "Banyoyu bir gün kullanmayın. Sızıntı sürüyorsa basınçlı boru daha olasıdır; duruyorsa gider veya yalıtıma bakılır.",
+            "Sonra yalnızca lavaboyu, ertesi gün yalnızca duşu kullanın. Suyun hangisinde geri geldiğini not edin. Bu bilgi tespit süresini kısaltır."
+          ]
+        }
+      ],
+      "sssEk": [
+        [
+          "Banyoda su kaçağı fayans kırmadan bulunur mu?",
+          "Çoğu durumda evet. Basınçlı borular dinlenir, sıcak su hattı termal kamerayla taranır, gidere kamerayla bakılır. Onarım için yalnızca kaçağın olduğu nokta açılır."
+        ],
+        [
+          "Derzleri yenilemek su kaçağını çözer mi?",
+          "Yalnızca su derzlerden geçiyorsa çözer. Kaçak borudaysa derz yenilemek sorunu bir süre gizler, su altta akmaya devam eder."
+        ],
+        [
+          "Gömme rezervuar su kaçırıyorsa duvar kırılır mı?",
+          "Çoğu parça, kumanda panelinin arkasındaki açıklıktan değiştirilebilir. Sorun duvar içindeki boru bağlantısındaysa o nokta açılır."
+        ]
+      ]
+    },
+    {
       "tip": "kurum",
       "dosya": "gizlilik.html",
       "baslik": "Gizlilik ve Çerezler · Tespit Pro su kaçağı tespiti",
@@ -544,12 +672,42 @@
         }
       ],
       "sssEk": []
+    },
+    {
+      "tip": "kurum",
+      "dosya": "iletisim.html",
+      "baslik": "İletişim ve Yol Tarifi · Tespit Pro su kaçağı tespiti",
+      "aciklama": "Tespit Pro su kaçağı tespiti iletişim: 0541 373 00 69, Şirinevler Yeşilbağ Sk. No:11/A, Bahçelievler, İstanbul. 7 gün 24 saat.",
+      "h1": "İletişim",
+      "heroBaslik": "Bize<br><em>ulaşın.</em>",
+      "giris": "En hızlı yol telefondur: 0541 373 00 69. WhatsApp'tan fotoğraf veya video da gönderebilirsiniz.",
+      "heroFoto": "termal-balkon",
+      "heroAlt": "Ekip üyesi termal kamerayla tesisatı tarıyor",
+      "bolge": null,
+      "paragraflar": [],
+      "mahalleler": [],
+      "bolumler": [
+        {
+          "baslik": "Adres ve saatler",
+          "paragraflar": [
+            "Şirinevler Mah. Kazım Karabekir Cad. Yeşilbağ Sk. No:11/A, 34188 Bahçelievler / İstanbul. Haftanın 7 günü 24 saat ulaşabilirsiniz. İş sizin adresinizde yapılır; buraya gelmeden önce lütfen arayın.",
+            "<a href=\"https://maps.google.com/?cid=11539754779874183849\">Google Haritalar'da aç</a> · <a href=\"https://yandex.com.tr/maps/org/134085616286\">Yandex Haritalar'da aç</a>"
+          ]
+        },
+        {
+          "baslik": "Ararken neyi söylemelisiniz?",
+          "paragraflar": [
+            "Suyun nerede göründüğünü, ne zaman başladığını ve bütün musluklar kapalıyken sayacın dönüp dönmediğini söyleyin. Mahallenizi de ekleyin ki geliş süresini hesaplayalım."
+          ]
+        }
+      ],
+      "sssEk": []
     }
   ],
   "slider": [
     {
       "foto": "akustik-banyo",
-      "baslik": "Kaçağı var,<br><em>biz buluruz.</em>",
+      "baslik": "Kırmadan<br><em>su kaçağı tespiti.</em>",
       "metin": "Su kaçağını termal kamera ve akustik dinlemeyle kırmadan buluyor, yalnızca o noktayı açıp onarıyoruz. Gece gündüz, haftanın her günü.",
       "alt": "Tespit Pro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
       "sekme": "AKUSTİK",
@@ -868,16 +1026,7 @@
     "heroAlt": "Termal kamera ekranında kaçak bölgesi görülüyor",
     "sssEk": []
   },
-  "ekSayfalar": [
-    {
-      "dosya": "bakirkoy-su-kacagi-tespiti.html",
-      "h1": "Bakırköy Su Kaçağı Tespiti"
-    },
-    {
-      "dosya": "bagcilar-su-kacagi-tespiti.html",
-      "h1": "Bağcılar Su Kaçağı Tespiti"
-    }
-  ],
+  "ekSayfalar": [],
   "medya": {
     "baslik": "Gerçek işlerden<br>videolar.",
     "giris": "Cihazların nasıl çalıştığını ve kaçağın nasıl bulunduğunu izleyin.",
@@ -923,6 +1072,35 @@
         "alt": "Lavabo bataryası pense ile tamir ediliyor",
         "etiket": "Musluk ve batarya tamiri"
       }
+    ]
+  },
+  "kisaca": {
+    "baslik": "Kısaca Tespit Pro.",
+    "satirlar": [
+      [
+        "Kimiz?",
+        "Tespit Pro su kaçağı tespiti, İstanbul Bahçelievler Şirinevler merkezli bir su kaçağı tespiti ve tesisat firmasıdır."
+      ],
+      [
+        "Ne yapıyoruz?",
+        "Su kaçağının yerini kırmadan buluyor, onayınızla yalnızca o noktayı açıp onarıyoruz. Tıkanıklık açma, kameralı gider görüntüleme ve tesisat tamiri de yapıyoruz."
+      ],
+      [
+        "Nasıl buluyoruz?",
+        "Sıcak su ve ısıtma hatlarını termal kamerayla tarıyor, basınçlı boruları akustik cihazla dinliyor, giderlere kamerayla bakıyoruz."
+      ],
+      [
+        "Nereye geliyoruz?",
+        "Bahçelievler, Şirinevler, Yenibosna, Bakırköy, Güngören, Bağcılar, Küçükçekmece, Esenler ve İstanbul Avrupa Yakası."
+      ],
+      [
+        "Ne zaman?",
+        "Haftanın 7 günü 24 saat."
+      ],
+      [
+        "Nasıl ulaşırsınız?",
+        "Telefon ve WhatsApp: <a href=\"tel:+905413730069\">0541 373 00 69</a>"
+      ]
     ]
   }
 }

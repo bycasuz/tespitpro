@@ -245,6 +245,10 @@ if(v==="evet")yukle();else if(v!=="hayir")c.hidden=false;
 c.addEventListener("click",function(e){var b=e.target.closest("[data-izin]");if(!b)return;var x=b.dataset.izin;try{localStorage.setItem(k,x)}catch(e){}c.hidden=true;if(x==="evet")yukle();else if(window.gtag){window["ga-disable-"+ID]=true}});
 var z=d.getElementById("izinDegistir");if(z)z.addEventListener("click",function(){c.hidden=false});
 d.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a||!window.gtag)return;var h=a.getAttribute("href");if(h.indexOf("tel:")===0)gtag("event","telefon_tiklama",{sayfa:location.pathname});else if(h.indexOf("https://wa.me")===0)gtag("event","whatsapp_tiklama",{sayfa:location.pathname})})})();</script>`;
+const kisaca = `<section class="bolum" id="kisaca" aria-labelledby="ks-bas"><div class="kap">
+<div class="bolum-bas"><h2 id="ks-bas">${J.kisaca.baslik}</h2></div>
+<dl class="kisaca">${J.kisaca.satirlar.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>
+</div></section>`;
 const HIZMETLER = J.sayfalar.filter((s) => s.tip === "hizmet");
 const hizmetler = (haric) => `<section class="bolum" id="hizmetler" aria-labelledby="hz-bas" style="padding-top:0"><div class="kap">
 <div class="bolum-bas"><h2 id="hz-bas">Hizmetlerimiz.</h2></div>
@@ -328,7 +332,7 @@ if(sb){
 const alt = () => `</main>
 <footer class="alt-bilgi"><div class="kap">
 <div><a class="logo" href="index.html">${IK.logo}<span>Tespit<b>pro</b></span></a><p>Kırmadan su kaçağı tespiti ve noktasal onarım.<br>${ADRES}</p><p style="margin-top:10px"><a href="tel:${TEL}">${TEL_GOR}</a> · Her gün 24 saat</p></div>
-<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
+<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
 <div><h3>Bölgeler</h3><ul>${J.bolgeler.filter((b) => b.sayfa).map((b) => `<li><a href="${b.sayfa}">${b.ad} su kaçağı tespiti</a></li>`).join("")}<li><a href="su-kacagi-rehberi.html">Su kaçağı rehberi</a></li></ul></div>
 <div><h3>Google</h3><ul><li><a href="${MAPS}">Haritalar'da yol tarifi</a></li><li><a href="${MAPS}">Google yorumları (${puanY()} ★)</a></li><li><a href="${YORUM_YAZ}">Yorum yazın</a></li></ul></div>
 <p class="telif">© ${new Date().getFullYear()} Tespit Pro. Fotoğraflar Tespit Pro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
@@ -357,8 +361,8 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   if (ham.tip === "hizmet") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Service", name: ham.h1, serviceType: ham.hizmet, description: ham.aciklama, url: SITE + ham.dosya, provider: { "@id": SITE + "#isletme" }, areaServed: F.alanlar.map((n) => ({ "@type": "Place", name: n + ", İstanbul" })) })}</script>`;
   if (ham.tip === "kurum") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "AboutPage", name: ham.h1, url: SITE + ham.dosya, about: { "@id": SITE + "#isletme" } })}</script>`;
   if (ham.tip === "ana") s.ekSema = videoSema;
-  s.govde = () => s.sade ? hizmetMetni(s) : s.bolumler ? hizmetMetni(s) + sss(s.sss) + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
-    ? belirtiler + hizmetler() + yontemler + surec + galeri + medya + rehberKart() + yorumlar() + kimlere + bolgeler + sss(SSS_ORTAK) + talepFormu() + kapanis
+  s.govde = () => s.sade ? hizmetMetni(s) : s.bolumler ? hizmetMetni(s) + (s.sss.length ? sss(s.sss) : "") + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
+    ? belirtiler + kisaca + hizmetler() + yontemler + surec + galeri + medya + rehberKart() + yorumlar() + kimlere + bolgeler + sss(SSS_ORTAK) + talepFormu() + kapanis
     : rehber ? rehberSayfasi(s)
     : bolgeMetni(s.bolge, s.paragraflar, s.mahalleler) + belirtiler + yontemler + yorumlar() + hizmetler() + sss(s.sss) + talepFormu() + kapanis;
   return s;
