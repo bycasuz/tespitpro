@@ -328,7 +328,7 @@ if(sb){
 const alt = () => `</main>
 <footer class="alt-bilgi"><div class="kap">
 <div><a class="logo" href="index.html">${IK.logo}<span>Tespit<b>pro</b></span></a><p>Kırmadan su kaçağı tespiti ve noktasal onarım.<br>${ADRES}</p><p style="margin-top:10px"><a href="tel:${TEL}">${TEL_GOR}</a> · Her gün 24 saat</p></div>
-<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="tesisatci.html">Tesisatçı</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
+<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
 <div><h3>Bölgeler</h3><ul>${J.bolgeler.filter((b) => b.sayfa).map((b) => `<li><a href="${b.sayfa}">${b.ad} su kaçağı tespiti</a></li>`).join("")}<li><a href="su-kacagi-rehberi.html">Su kaçağı rehberi</a></li></ul></div>
 <div><h3>Google</h3><ul><li><a href="${MAPS}">Haritalar'da yol tarifi</a></li><li><a href="${MAPS}">Google yorumları (${puanY()} ★)</a></li><li><a href="${YORUM_YAZ}">Yorum yazın</a></li></ul></div>
 <p class="telif">© ${new Date().getFullYear()} Tespit Pro. Fotoğraflar Tespit Pro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
@@ -387,7 +387,7 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   const EK = (J.ekSayfalar || []).filter((x) => fs.existsSync(path.join(CIKIS, x.dosya)));
   const HEPSI = [...SAYFALAR, ...EK];
   fs.writeFileSync(path.join(CIKIS, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${HEPSI.map((s) => `<url><loc>${SITE}${s.dosya === "index.html" ? "" : s.dosya}</loc><lastmod>${bugun}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\n\n# Yapay zekâ asistanları ve arama botları\n${["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","Bingbot","YandexBot"].map((b) => "User-agent: " + b).join("\n")}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
   fs.writeFileSync(path.join(CIKIS, "llms.txt"), `# ${F.ad}\n\n> ${F.tanitim}\n\nDiğer yazımlar: ${F.digerAd.join(", ")}. Araç arıza tespit cihazı (OBD) satan aynı adlı markayla ilgisi yoktur.\n\n## İletişim\n- Telefon: ${TEL_GOR}\n- Adres: ${ADRES}\n- Çalışma saatleri: her gün 24 saat\n- Google Haritalar: ${MAPS}\n\n## Hizmetler\n${F.hizmetler.map((h) => "- " + h).join("\n")}\n\n## Hizmet bölgeleri\n${F.alanlar.join(", ")} (İstanbul)\n\n## Sık sorulanlar\n${[...SSS_ORTAK, ...J.sayfalar.filter((x) => x.bolumler).flatMap((x) => x.sssEk)].map(([q, a]) => `### ${q}\n${a}`).join("\n\n")}\n\n## Sayfalar\n${HEPSI.map((s) => `- [${s.h1}](${SITE}${s.dosya === "index.html" ? "" : s.dosya})`).join("\n")}\n`);
   fs.writeFileSync(path.join(CIKIS, ".nojekyll"), "");
   fs.writeFileSync(path.join(CIKIS, INDEXNOW + ".txt"), INDEXNOW);

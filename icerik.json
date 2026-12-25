@@ -157,6 +157,59 @@
     },
     {
       "tip": "hizmet",
+      "dosya": "tesisatci.html",
+      "h1": "Bahçelievler ve Şirinevler tesisatçı",
+      "heroBaslik": "Bahçelievler ve Şirinevler<br><em>tesisatçı.</em>",
+      "baslik": "Bahçelievler ve Şirinevler Tesisatçı | 7/24 · Tespit Pro",
+      "aciklama": "Bahçelievler ve Şirinevler'de 7/24 su tesisatçısı: musluk, batarya, klozet, boru tamiri, tıkanıklık ve su kaçağı. Arayın: 0541 373 00 69.",
+      "giris": "Musluk, batarya, klozet, duş, boru ve petek işleri için Şirinevler Yeşilbağ Sokak'tan geliyoruz. Haftanın 7 günü 24 saat arayabilirsiniz.",
+      "heroFoto": "musluk-tamiri",
+      "heroAlt": "Lavabo bataryası pense ile tamir ediliyor",
+      "hizmet": "Su tesisatçısı",
+      "ozet": "Musluk, batarya, klozet, boru ve petek işleri.",
+      "bolge": null,
+      "paragraflar": [],
+      "mahalleler": [],
+      "bolumler": [
+        {
+          "baslik": "Hangi işlere bakıyoruz?",
+          "paragraflar": [
+            "<strong>Musluk ve batarya:</strong> Damlatan musluk tamiri, yeni batarya montajı, lavabo altı bağlantıları.",
+            "<strong>Banyo ve tuvalet:</strong> Klozet montajı ve tamiri, duş bataryası, sifon ve gider bağlantıları.",
+            "<strong>Su boruları:</strong> Patlayan veya sızdıran borunun yerini bulma ve o noktadan onarma.",
+            "<strong>Petek ve vana:</strong> Petek vanası sızıntıları ve kalorifer hattı kaçakları.",
+            "<strong>Gider:</strong> Lavabo, klozet, banyo ve mutfak giderlerinde tıkanıklık açma; gerekirse boru içini kamerayla görüntüleme."
+          ]
+        },
+        {
+          "baslik": "Boru patladıysa önce ne yapmalı?",
+          "paragraflar": [
+            "Ana su vanasını kapatın. Vana genellikle sayacın yanında, banyoda veya mutfak tezgâhının altındadır. Kapandıktan sonra bir musluk açıp borudaki suyu boşaltın.",
+            "Su elektrik prizine veya panosuna ulaştıysa ıslak zemine basmayın ve panoya dokunmayın. Sigortaya ancak kuru ve güvenli bir yerden erişebiliyorsanız elektriği kapatın; erişemiyorsanız uzaklaşıp elektrik dağıtım şirketini (186) arayın. Sonra bizi arayın."
+          ]
+        }
+      ],
+      "sssEk": [
+        [
+          "Şirinevler'de şu an açık tesisatçı var mı?",
+          "Evet, haftanın 7 günü 24 saat ulaşabilirsiniz. Telefon ve WhatsApp: 0541 373 00 69."
+        ],
+        [
+          "Bahçelievler'e ne kadar sürede geliyorsunuz?",
+          "Merkezimiz Şirinevler'de. Süre trafiğe ve o anki işe göre değişir; aradığınızda söyleriz."
+        ],
+        [
+          "Küçük bir musluk tamiri için de geliyor musunuz?",
+          "Evet. Musluk, batarya, sifon ve rezervuar gibi küçük tamirleri de yapıyoruz."
+        ],
+        [
+          "Doğalgaz tesisatı yapıyor musunuz?",
+          "Doğalgaz tesisatı yalnızca yetkili ve sertifikalı firmalarca yapılabilir. Biz su, gider ve kalorifer hatlarıyla ilgileniyoruz. Gaz kokusu alırsanız bulunduğunuz yerden çıkıp 187'yi arayın."
+        ]
+      ]
+    },
+    {
+      "tip": "hizmet",
       "dosya": "alt-kata-su-sizintisi-tespiti.html",
       "baslik": "Alt Kata Su Sızması: Nedeni ve Kaynağının Tespiti · Tespit Pro",
       "aciklama": "Alt kata su iniyorsa kaynağını termal kamera ve akustik dinlemeyle kırmadan buluyoruz. Bahçelievler, Şirinevler ve çevresi, 7/24: 0541 373 00 69.",
@@ -816,10 +869,6 @@
     "sssEk": []
   },
   "ekSayfalar": [
-    {
-      "dosya": "tesisatci.html",
-      "h1": "Bahçelievler ve Şirinevler Tesisatçı"
-    },
     {
       "dosya": "bakirkoy-su-kacagi-tespiti.html",
       "h1": "Bakırköy Su Kaçağı Tespiti"

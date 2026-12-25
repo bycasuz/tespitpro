@@ -41,6 +41,18 @@ Evet, haftanın 7 günü 24 saat çalışıyoruz. Alt kata su iniyorsa önce ana
 ### Tespitten sonra tamiri de siz mi yapıyorsunuz?
 Evet. Kaçağın yerini size gösteriyoruz; onayınızla aynı ekip onarımı yapıyor.
 
+### Şirinevler'de şu an açık tesisatçı var mı?
+Evet, haftanın 7 günü 24 saat ulaşabilirsiniz. Telefon ve WhatsApp: 0541 373 00 69.
+
+### Bahçelievler'e ne kadar sürede geliyorsunuz?
+Merkezimiz Şirinevler'de. Süre trafiğe ve o anki işe göre değişir; aradığınızda söyleriz.
+
+### Küçük bir musluk tamiri için de geliyor musunuz?
+Evet. Musluk, batarya, sifon ve rezervuar gibi küçük tamirleri de yapıyoruz.
+
+### Doğalgaz tesisatı yapıyor musunuz?
+Doğalgaz tesisatı yalnızca yetkili ve sertifikalı firmalarca yapılabilir. Biz su, gider ve kalorifer hatlarıyla ilgileniyoruz. Gaz kokusu alırsanız bulunduğunuz yerden çıkıp 187'yi arayın.
+
 ### Alt kata su iniyorsa ilk ne yapmalıyım?
 Ana vanayı kapatın ve ıslanan bölgedeki elektrikli cihazları kullanmayın. Su vanayı kapatınca duruyorsa sorun büyük olasılıkla temiz su hattındadır. Sonra bizi arayın.
 
@@ -109,6 +121,7 @@ Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kul
 - [Bahçelievler su kaçağı tespiti](https://tespitprosukacagi.com.tr/bahcelievler-su-kacagi-tespiti.html)
 - [Şirinevler su kaçağı tespiti](https://tespitprosukacagi.com.tr/sirinevler-su-kacagi-tespiti.html)
 - [Esenler su kaçağı tespiti](https://tespitprosukacagi.com.tr/esenler-su-kacagi-tespiti.html)
+- [Bahçelievler ve Şirinevler tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
 - [Alt kata su sızıntısı tespiti](https://tespitprosukacagi.com.tr/alt-kata-su-sizintisi-tespiti.html)
 - [Yerden ısıtma ve kalorifer kaçak tespiti](https://tespitprosukacagi.com.tr/yerden-isitma-kalorifer-kacak-tespiti.html)
 - [Tıkanıklık açma ve kameralı gider görüntüleme](https://tespitprosukacagi.com.tr/tikaniklik-acma-kamerali-gider-goruntuleme.html)
@@ -117,6 +130,5 @@ Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kul
 - [Tespit Pro su kaçağı tespiti hakkında](https://tespitprosukacagi.com.tr/hakkimizda.html)
 - [Gizlilik ve çerezler](https://tespitprosukacagi.com.tr/gizlilik.html)
 - [Su kaçağı rehberi](https://tespitprosukacagi.com.tr/su-kacagi-rehberi.html)
-- [Bahçelievler ve Şirinevler Tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
 - [Bakırköy Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)
 - [Bağcılar Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bagcilar-su-kacagi-tespiti.html)
