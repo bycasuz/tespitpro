@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bycasuz.github.io/tespitpro/sitemap.xml
+Sitemap: https://tespitprosukacagi.com.tr/sitemap.xml

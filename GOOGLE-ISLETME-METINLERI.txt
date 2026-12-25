@@ -7,7 +7,7 @@ TESPITPRO — GOOGLE İŞLETME PROFİLİ DÜZELTMELERİ (onayınla uygulanacak)
    Not      : İşletme ADINA anahtar kelime EKLEME ("TespitPro" kalsın) — kapatılma riski.
 
 2) WEB SİTESİ
-   https://bycasuz.github.io/tespitpro/   (yayınlanınca)
+   https://tespitprosukacagi.com.tr/   (yayınlanınca)
 
 3) AÇIKLAMA (750 karakter sınırı)
 TespitPro, Bahçelievler Şirinevler'deki merkezinden Bahçelievler, Esenler, Yenibosna, Güngören ve Bakırköy'e 7 gün 24 saat su kaçağı tespiti hizmeti verir. Kaçağın yerini akustik dinleme cihazı ve kamerayla duvarı ya da zemini kırmadan buluyor, size gösteriyor ve onayınızla yalnızca o noktayı açarak onarıyoruz. Alt kata su sızması, sebepsiz yükselen su faturası, duvarda nem ve küf, bina girişi ve ana hat kaçakları en sık çözdüğümüz sorunlardır. Gece ve hafta sonu da geliyoruz.
@@ -39,7 +39,7 @@ https://search.google.com/local/writereview?placeid=ChIJu-e2S3qlyhQRqUqEAdVxJaA
    Adres   : Şirinevler Mah. Yeşilbağ Sk. No:11 D:A, 34188 Bahçelievler/İstanbul
    Telefon : 0541 373 00 69
    Saat    : Her gün 24 saat
-   Site    : https://bycasuz.github.io/tespitpro/
+   Site    : https://tespitprosukacagi.com.tr/
    Kayıt   : Bing Places (Google'dan içe aktar), Apple Business Connect, Yandex Sprav,
              Foursquare, Armut (hizmet veren ol), Cylex, Bulurum
 
