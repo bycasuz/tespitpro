@@ -17,9 +17,13 @@ Diğer yazımlar: TespitPro, Tespit Pro. Araç arıza tespit cihazı (OBD) satan
 - Kameralı gider ve boru inceleme
 - Noktasal su kaçağı onarımı
 - Tıkanıklık açma
+- Alt kata su sızıntısı tespiti
+- Yerden ısıtma kaçak tespiti
+- Kalorifer ve petek hattı kaçak tespiti
+- Sıhhi tesisat tamiri
 
 ## Hizmet bölgeleri
-Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar (İstanbul)
+Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar, Küçükçekmece (İstanbul)
 
 ## Sık sorulanlar
 ### Su kaçağı olduğunu nasıl anlarım?
@@ -37,11 +41,61 @@ Evet, haftanın 7 günü 24 saat çalışıyoruz. Alt kata su iniyorsa önce ana
 ### Tespitten sonra tamiri de siz mi yapıyorsunuz?
 Evet. Kaçağın yerini size gösteriyoruz; onayınızla aynı ekip onarımı yapıyor.
 
+### Alt kata su iniyorsa ilk ne yapmalıyım?
+Ana vanayı kapatın ve ıslanan bölgedeki elektrikli cihazları kullanmayın. Su vanayı kapatınca duruyorsa sorun büyük olasılıkla temiz su hattındadır. Sonra bizi arayın.
+
+### Komşuya inen suyun hangi daireden geldiği anlaşılır mı?
+Çoğu durumda evet. Sızıntının kaynağı cihazla takip edilir ve hangi hattan geldiği yerinde gösterilir. Ortak kolon borusu ile daire içi hat ayrı ayrı kontrol edilir.
+
+### Banyonun tamamını kırmak gerekir mi?
+Boru kaçağında genellikle gerekmez; yalnızca kaçağın olduğu nokta açılır. Sorun zemin yalıtımındaysa daha geniş bir çalışma gerekebilir, bunu tespitten sonra açıkça söylüyoruz.
+
+### Kombi neden sürekli su eksiltir?
+En sık nedenler ısıtma hattındaki bir kaçak, petek vanası sızıntısı veya kombinin genleşme tankı ve emniyet ventili sorunlarıdır. Görünürde ıslaklık yoksa hattı cihazla taratmak gerekir.
+
+### Yerden ısıtma kaçağı zemin sökülmeden bulunur mu?
+Çoğu durumda evet. Isıtma açıkken termal kamerayla boruların ısı izi görülür ve kaçak bölgesi daraltılır. Onarım için yalnızca kaçak noktası açılır.
+
+### Kontrolden önce ne yapmalıyım?
+Mümkünse ısıtmayı açık bırakın, çünkü termal kamera sıcaklık farkını görür. Kombinin basıncının ne kadar sürede düştüğünü not etmeniz de işimizi kolaylaştırır.
+
+### Tıkanıklık açarken boru veya fayans kırılır mı?
+Hayır, makine gider ağzından borunun içine girer. Kırma ancak kamerada borunun kırık veya çökmüş olduğu görülürse gündeme gelir ve önce sizin onayınız alınır.
+
+### Kimyasal gider açıcı kullanmalı mıyım?
+Tam tıkalı giderde önermiyoruz. Ürün borunun içinde bekler, hem boruya zarar verebilir hem de gideri açacak kişi için tehlikelidir. Kullandıysanız bunu bize mutlaka söyleyin ve başka bir ürünle karıştırmayın.
+
+### Gider borusuna kamerayla bakılabilir mi?
+Evet. Boru içi kamerayla tıkanıklığın yeri, kırık ve çökmeler görülebilir.
+
+### Klozet su kaçırıyor mu, nasıl anlarım?
+Rezervuara birkaç damla gıda boyası damlatın ve 20 dakika sifonu çekmeyin. Klozetin içinde renk görürseniz iç takım su kaçırıyordur.
+
+### Sayaç dönüyor ama hiçbir yerde ıslaklık yok, kaçak olabilir mi?
+Evet. Su zemin altına, toprağa veya gidere sızıyor olabilir. Bu tür gizli kaçaklar cihazla dinlenerek bulunur.
+
+### Kaçağın yerini kırmadan bulabilir misiniz?
+Çoğu durumda evet. Akustik dinleme ve termal kamerayla yerini belirliyor, onarım için yalnızca o noktayı açıyoruz.
+
+### Tespit Pro su kaçağı tespiti nerede?
+Şirinevler Mah. Kazım Karabekir Cad. Yeşilbağ Sk. No:11/A, Bahçelievler, İstanbul. İş müşterinin adresinde yapılır; gelmeden önce arayın.
+
+### Hangi saatlerde ulaşabilirim?
+Haftanın 7 günü 24 saat 0541 373 00 69 numarasından arayabilir veya WhatsApp'tan yazabilirsiniz.
+
+### Hangi cihazları kullanıyorsunuz?
+Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kullanıyoruz.
+
 ## Sayfalar
 - [Kırmadan su kaçağı tespiti](https://bycasuz.github.io/tespitpro/)
 - [Bahçelievler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/bahcelievler-su-kacagi-tespiti.html)
 - [Şirinevler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/sirinevler-su-kacagi-tespiti.html)
 - [Esenler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/esenler-su-kacagi-tespiti.html)
+- [Alt kata su sızıntısı tespiti](https://bycasuz.github.io/tespitpro/alt-kata-su-sizintisi-tespiti.html)
+- [Yerden ısıtma ve kalorifer kaçak tespiti](https://bycasuz.github.io/tespitpro/yerden-isitma-kalorifer-kacak-tespiti.html)
+- [Tıkanıklık açma ve kameralı gider görüntüleme](https://bycasuz.github.io/tespitpro/tikaniklik-acma-kamerali-gider-goruntuleme.html)
+- [Su faturası yüksek geldi, kaçak var mı?](https://bycasuz.github.io/tespitpro/su-faturasi-yuksek-geldi.html)
+- [Tespit Pro su kaçağı tespiti hakkında](https://bycasuz.github.io/tespitpro/hakkimizda.html)
 - [Su kaçağı rehberi](https://bycasuz.github.io/tespitpro/su-kacagi-rehberi.html)
 - [Bahçelievler ve Şirinevler Tesisatçı](https://bycasuz.github.io/tespitpro/tesisatci.html)
 - [Bakırköy Su Kaçağı Tespiti](https://bycasuz.github.io/tespitpro/bakirkoy-su-kacagi-tespiti.html)
