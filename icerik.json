@@ -55,8 +55,8 @@
     {
       "tip": "ana",
       "dosya": "index.html",
-      "baslik": "Tespit Pro | Kırmadan Su Kaçağı Tespiti · Bahçelievler, Şirinevler · 7/24",
-      "aciklama": "Termal kamera ve akustik dinleme ile kırmadan su kaçağı tespiti, noktasal onarım. Bahçelievler, Şirinevler, Esenler · 7/24 · 0541 373 00 69.",
+      "baslik": "Kırmadan Su Kaçağı Tespiti Şirinevler, Bahçelievler | Tespit Pro",
+      "aciklama": "Şirinevler merkezli Tespit Pro: termal kamera, akustik dinleme ve boru içi kamerayla kırmadan su kaçağı tespiti. 7/24 telefon ve WhatsApp: 0541 373 00 69.",
       "h1": "Kırmadan su kaçağı tespiti",
       "heroBaslik": "Kaçağı var,<br><em>biz buluruz.</em>",
       "giris": "Su kaçağını termal kamera ve akustik dinlemeyle kırmadan buluyor, yalnızca o noktayı açıp onarıyoruz. Gece gündüz, haftanın her günü.",
@@ -70,17 +70,17 @@
     {
       "tip": "bolge",
       "dosya": "bahcelievler-su-kacagi-tespiti.html",
-      "baslik": "Bahçelievler Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
-      "aciklama": "Bahçelievler'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
+      "baslik": "Bahçelievler Su Kaçağı Tespiti: Daire ve Bina Hattı | Tespit Pro",
+      "aciklama": "Bahçelievler'in 11 mahallesinde kırmadan su kaçağı tespiti. Kaçak dairede mi, ortak hatta mı? Servis ve fiyat süreci. 7/24: 0541 373 00 69.",
       "h1": "Bahçelievler su kaçağı tespiti",
       "heroBaslik": "Bahçelievler'de<br><em>su kaçağı tespiti.</em>",
-      "giris": "Bahçelievler'in tüm mahallelerinde kaçağı termal kamera ve akustik dinlemeyle kırmadan buluyoruz. Merkezimiz Şirinevler'de; gece ve hafta sonu da geliyoruz.",
+      "giris": "Bahçelievler'in 11 mahallesine de geliyoruz. Önce sorunun daire içinde mi, binanın ortak hattında mı olduğunu ayırıyor, yerini kırmadan arıyoruz.",
       "heroFoto": "termal-balkon",
-      "heroAlt": "Bahçelievler'de bir apartmanda termal kamerayla tesisat taraması",
+      "heroAlt": "Ekip üyesi termal kamerayla tesisatı tarıyor",
       "bolge": "Bahçelievler",
       "paragraflar": [
-        "Bahçelievler'deki apartmanların önemli bir kısmında tesisat yıllar içinde yenilenmediği için gizli kaçaklar sık görülüyor. En sık karşılaştığımız durumlar: banyodan alt kata su sızması, mutfak tezgâhı altındaki bağlantılardan sızıntı, kombi hattındaki kaçaklar ve bina girişindeki ana hat kaçakları.",
-        "Kaçağın yerini termal kamera, akustik dinleme ve gerekirse kamerayla kesinleştirdiğimiz için bütün banyoyu veya mutfağı kırmak gerekmiyor; yalnızca kaçağın olduğu nokta açılıp onarılıyor."
+        "Bir apartmanda su kaçağının ilk sorusu “nerede?” değil, “kimin hattında?” olur. Daire içi boru, ortak kolon ve bina girişindeki ana hat farklı kontrol edilir; onarım kararını veren kişi de değişir.",
+        "Hattın türüne göre termal kamera, akustik dinleme veya boru içi kamera kullanıyoruz. Yeri size gösterdikten sonra, onarım isterseniz yalnızca o nokta açılır."
       ],
       "mahalleler": [
         "Şirinevler",
@@ -98,18 +98,40 @@
       "sssEk": [
         [
           "Bahçelievler'e ne kadar sürede geliyorsunuz?",
-          "Merkezimiz Şirinevler'de olduğu için Bahçelievler içindeki adreslere genellikle kısa sürede ulaşıyoruz; trafik durumuna göre telefonda net süre veriyoruz."
+          "Merkezimiz ilçenin içinde, Şirinevler'de. Süre trafiğe ve o anki işe göre değişir; telefonda net bir saat söyleriz."
+        ],
+        [
+          "Ortak hattaki kaçağın ücretini kim öder?",
+          "Genellikle ortak hat apartmanın, daire içi hat o dairenin gideri olarak değerlendirilir. Kesin durum yönetim planınıza ve arızanın nedenine bağlıdır."
+        ],
+        [
+          "Tespitten sonra tıkanıklık veya boru onarımı da yapıyor musunuz?",
+          "Evet. Noktasal boru onarımı, tıkanıklık açma ve kameralı gider görüntüleme de yapıyoruz. Her birinin ücretini ayrı sorun."
         ]
       ],
       "bolumlerEk": [
         {
-          "baslik": "Mahallelere göre.",
+          "baslik": "Daire içi mi, binanın ortak hattı mı?",
           "paragraflar": [
-            "<strong>Şirinevler:</strong> Merkezimiz burada, Yeşilbağ Sokak'ta. <a href=\"sirinevler-su-kacagi-tespiti.html\">Şirinevler sayfası</a>.",
-            "<strong>Yenibosna:</strong> Ev ve iş yerlerine geliyoruz. <a href=\"yenibosna-su-kacagi-tespiti.html\">Yenibosna sayfası</a>.",
-            "<strong>Kocasinan:</strong> Su kaçağı bulma, tıkanıklık açma ve boru tamiri için arayabilirsiniz.",
-            "<strong>Siyavuşpaşa:</strong> Su kaçağı tespitinin yanında musluk, batarya ve klozet gibi tesisat işlerine de bakıyoruz.",
-            "<strong>Soğanlı:</strong> Alt kata inen su, duvarda nem ve yüksek fatura şikâyetlerinde kaynağı cihazla ayırıyoruz."
+            "<strong>Dairenin sayacı ilerliyorsa:</strong> Dairede su kullanan her şey kapalıyken sayaç hâlâ ilerliyorsa sayaçtan sonraki hatta, yani dairenin kendi tesisatında görünmeyen bir tüketim olabilir.",
+            "<strong>Dairenin sayacı duruyor ama su geliyorsa:</strong> Ortak kolon, gider, çatı veya yalıtım gibi sayaçtan geçmeyen bir kaynak düşünülür.",
+            "<strong>Bina ana sayacı ile daire sayaçları tutmuyorsa:</strong> Ana sayaç ile daireler arasındaki ortak hat kontrol edilir. Bu karşılaştırmayı yönetici faturalardan yapabilir.",
+            "Ortak hatta çalışmak için yönetimin onayı gerekir. Bulduğumuz noktayı yöneticiye de yerinde gösteriyoruz."
+          ]
+        },
+        {
+          "baslik": "Servis ve fiyat süreci.",
+          "paragraflar": [
+            "<strong>Telefonda:</strong> Belirtiyi, mahallenizi ve taranacak alanı konuşuyoruz. Servis ve tespit ücretini bu görüşmede sorun.",
+            "<strong>Adreste:</strong> Hattı kontrol ediyor, bulduğumuz noktayı işaretleyip gösteriyoruz.",
+            "<strong>Onarımdan önce:</strong> Açılacak yer, onarım ücreti ve kaplamanın kime ait olduğu konuşulur. Onayınız olmadan bir yer açılmaz. Teklifte sorulacak soruların tamamı <a href=\"su-kacagi-tespiti-fiyati.html\">fiyat sayfasında</a>."
+          ]
+        },
+        {
+          "baslik": "Bahçelievler'de hangi mahallelere geliyoruz?",
+          "paragraflar": [
+            "Merkezimiz Şirinevler'de. Randevu ve hazırlık adımlarını <a href=\"sirinevler-su-kacagi-tespiti.html\">Şirinevler su kaçağı tespiti</a> sayfasında ayrıntılı anlattık. Ofis ve dükkânlar için <a href=\"yenibosna-su-kacagi-tespiti.html\">Yenibosna sayfasına</a> bakabilirsiniz.",
+            "Siyavuşpaşa, Kocasinan, Soğanlı ve ilçenin diğer mahallelerinde de aynı ekip çalışır. Musluk, batarya veya klozet gibi işler için <a href=\"tesisatci.html\">tesisatçı sayfamız</a> var."
           ]
         }
       ]
@@ -117,17 +139,17 @@
     {
       "tip": "bolge",
       "dosya": "sirinevler-su-kacagi-tespiti.html",
-      "baslik": "Şirinevler Su Kaçağı Tespiti | Mahallenizdeyiz · Tespit Pro",
-      "aciklama": "Şirinevler'de kırmadan su kaçağı tespiti ve noktasal onarım. Merkezimiz Yeşilbağ Sokak'ta; 7/24 · 0541 373 00 69.",
+      "baslik": "Şirinevler’de Kırmadan Su Kaçağı Tespiti | Tespit Pro",
+      "aciklama": "Şirinevler'de kırmadan su kaçağı tespiti: randevu nasıl işler, alt kata su iniyorsa ne yapılır, ekip gelmeden ne hazırlanır? 7/24: 0541 373 00 69.",
       "h1": "Şirinevler su kaçağı tespiti",
-      "heroBaslik": "Şirinevler'de<br><em>mahallenizdeyiz.</em>",
-      "giris": "Merkezimiz Şirinevler Yeşilbağ Sokak'ta. Mahalle içindeki adreslere çoğu zaman dakikalar içinde ulaşıyor, kaçağı cihaz ve kamerayla kırmadan buluyoruz.",
+      "heroBaslik": "Şirinevler'de kırmadan<br><em>su kaçağı tespiti.</em>",
+      "giris": "Merkezimiz Şirinevler Yeşilbağ Sokak'ta. Kaçağın yerini duvar ve zemini kırmadan arıyoruz; onarım gerekiyorsa onayınızla yalnızca o noktayı açıyoruz.",
       "heroFoto": "termal-duvar",
-      "heroAlt": "Şirinevler'de bir dairede duvar dibinde termal kamerayla ölçüm",
+      "heroAlt": "Ekip üyesi duvar dibinde termal kamerayla ölçüm yapıyor",
       "bolge": "Şirinevler",
       "paragraflar": [
-        "Şirinevler'deki eski ve yoğun yapılaşmış binalarda alt kata su sızması ve kolon hattı kaçakları sık görülüyor. Komşunuzdan \"tavanımıza su geliyor\" uyarısı aldıysanız kaynağı bulmadan fayans kırdırmayın.",
-        "Önce termal kamerayla ısı izini, akustik cihazla kaçağın sesini takip ediyor; kaçağın tam noktasını işaretleyip size gösteriyoruz. Onarım için yalnız o nokta açılıyor."
+        "Şirinevler'de bir dairede kaçak şüphesi varsa iki soru önce gelir: su hâlâ akıyor mu ve hangi hattan geliyor? İlki için ana vanayı kapatıp bekleyin. İkincisi için hattı cihazla kontrol ediyoruz.",
+        "Komşunuzdan “tavanımıza su geliyor” uyarısı aldıysanız kaynağı belirlenmeden fayans kırdırmayın. Lekenin yeri ile kaçağın yeri çoğu zaman aynı değildir."
       ],
       "mahalleler": [
         "Kazım Karabekir Caddesi",
@@ -139,24 +161,64 @@
       "sssEk": [
         [
           "Şirinevler'de acil durumda gelir misiniz?",
-          "Evet. Merkezimiz Şirinevler'de olduğu için gece de dahil hızlıca geliyoruz; alt kata su iniyorsa önce ana vanayı kapatıp bizi arayın."
+          "Evet, haftanın 7 günü 24 saat arayabilirsiniz. Alt kata su iniyorsa önce ana vanayı kapatın. Geliş saatini telefonda söyleriz."
+        ],
+        [
+          "Üst komşum evde yok, alt kattan kontrol yapılabilir mi?",
+          "Alt daireden ön inceleme yapılabilir, ancak suyun hangi hattan geldiğini ayırmak için genellikle üst daireye de girmek gerekir. Su akmaya devam ediyorsa yöneticinize haber verip dairenin suyunun kapatılmasını isteyin."
+        ],
+        [
+          "Merkeze gelip görüşebilir miyim?",
+          "İş müşterinin adresinde yapılır. Yeşilbağ Sokak'a uğramak isterseniz gelmeden önce 0541 373 00 69 numarasını arayın."
         ]
+      ],
+      "bolumlerEk": [
+        {
+          "baslik": "Mahalle içinde randevu nasıl işler?",
+          "paragraflar": [
+            "<strong>1. Arayın veya yazın.</strong> Belirtiyi, sokağınızı, bina numarasını ve katı söyleyin. Lekenin fotoğrafını WhatsApp'tan gönderebilirsiniz.",
+            "<strong>2. Saati telefonda kesinleştirelim.</strong> Yakın olmamız işimizi kolaylaştırır ama süre o anki işe ve trafiğe bağlıdır; aradığınızda gerçekçi bir saat söyleriz.",
+            "<strong>3. İş sizin adresinizde yapılır.</strong> Yeşilbağ Sokak'taki merkeze gelmeniz gerekmez; uğrayacaksanız önce arayın."
+          ]
+        },
+        {
+          "baslik": "Apartmanda alt kata su iniyorsa.",
+          "paragraflar": [
+            "Üst dairenin ana vanasını kapatın ve alt kattaki damlamayı izleyin. Damlama belirgin biçimde azalıyorsa basınçlı su hattı, değişmiyorsa gider, yalıtım veya ortak hat daha olasıdır. Bu bir ön ayrımdır, teşhis değildir.",
+            "Kontrolde iki daireye de girebilmek işi hızlandırır. Komşunuzla ortak bir saat ayarlayın; su kolon hattından geliyorsa yöneticinize de haber verin. <a href=\"alt-kata-su-sizintisi-tespiti.html\">Alt kata su sızıntısında kaynağı nasıl ayırdığımızı</a> ayrı sayfada anlattık."
+          ]
+        },
+        {
+          "baslik": "Ekip gelmeden önce neler hazır olmalı?",
+          "paragraflar": [
+            "<strong>Sayaç ve vana:</strong> İkisinin de yerini bulun, önünü açın.",
+            "<strong>Lavabo ve tezgâh altı:</strong> Boşaltın; bağlantılar ilk bakılan yerlerdendir.",
+            "<strong>Isıtma:</strong> Kombi hattından şüpheleniyorsanız ve su elektriğe ulaşmıyorsa ısıtmayı açık bırakın; termal kamera sıcaklık farkını görür.",
+            "<strong>Tadilat bilgisi:</strong> Banyo veya mutfak yenilendiyse boruların nereden geçtiğini bilen birini ya da eski fotoğrafları hazır tutun."
+          ]
+        },
+        {
+          "baslik": "Tespit kırmadan, onarım noktasal.",
+          "paragraflar": [
+            "Tespit çoğu durumda hiçbir yer açılmadan yapılır. Onarım farklıdır: boru duvarın veya zeminin içindeyse o noktanın açılması gerekir. İki işin ücretini ayrı sorun; <a href=\"su-kacagi-tespiti-fiyati.html\">fiyatı neyin belirlediğini</a> okuyabilirsiniz."
+          ]
+        }
       ]
     },
     {
       "tip": "bolge",
       "dosya": "esenler-su-kacagi-tespiti.html",
-      "baslik": "Esenler Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
-      "aciklama": "Esenler'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, alt kata su sızması ve noktasal onarım. 7/24 · 0541 373 00 69.",
+      "baslik": "Esenler Kırmadan Su Kaçağı Tespiti | Tespit Pro",
+      "aciklama": "Esenler'de duvardaki nem tesisattan mı, bitişik binadan mı? Kırmadan su kaçağı tespiti ve noktasal onarım. 7/24: 0541 373 00 69.",
       "h1": "Esenler su kaçağı tespiti",
       "heroBaslik": "Esenler'de<br><em>su kaçağı tespiti.</em>",
-      "giris": "Esenler'de alt kata su sızması, yüksek su faturası ve duvardaki nem için kaçağı cihazla kırmadan buluyor, aynı ekiple onarıyoruz.",
+      "giris": "Duvardaki nem, alt kata inen su veya yükselen fatura: kaynağın tesisat olup olmadığını önce kırmadan ayırıyor, onarım gerekiyorsa aynı ekiple yapıyoruz.",
       "heroFoto": "termal-balkon",
       "heroAlt": "Termal kamerayla bina tesisatında kaçak taraması",
       "bolge": "Esenler",
       "paragraflar": [
-        "Esenler'de en sık karşılaştığımız durumlardan biri alt kata su inmesi. Kaçağın yerini bilmeden fayans veya duvar kırmak hem masraflı hem de çoğu zaman yanlış noktayı açmak demek.",
-        "Biz önce cihazla dinleyip termal kamerayla bakıyor, yalnızca kaçağın olduğu noktayı açıyoruz. Tespit ve onarım aynı ekip tarafından yapılır."
+        "Duvarda nem görmek, duvarın içinde boru kaçağı olduğu anlamına gelmez. Aynı lekeyi dış cepheden giren yağmur, bitişik binanın gideri veya yoğuşma da yapabilir. Boru değiştirmeden önce bu ihtimalleri elemek gerekir.",
+        "Hattın basınçlı bölümünü dinliyor, sıcak su tarafını termal kamerayla tarıyoruz. Kaynak tesisat değilse bunu da söylüyoruz."
       ],
       "mahalleler": [
         "Esenler'in tüm mahalleleri",
@@ -166,18 +228,40 @@
       "sssEk": [
         [
           "Esenler'e de geliyor musunuz?",
-          "Evet, Esenler'in tüm mahallelerine geliyoruz. Merkezimiz Şirinevler'de, Esenler'e yakın mesafede."
+          "Evet, Esenler'in tüm mahallelerine geliyoruz. Şirinevler'den çıkıyoruz; saati telefonda kesinleştiriyoruz."
+        ],
+        [
+          "Kaçak çıkmazsa ne olur?",
+          "Kaynağın tesisat olmadığı anlaşılırsa bunu söyleriz; o durumda çatı, cephe veya yalıtım ustası gerekir. Bu durumda ücret alınıp alınmadığını randevudan önce telefonda sorun."
         ]
+      ],
+      "bolumlerEk": [
+        {
+          "baslik": "Nem tesisattan mı, dışarıdan mı?",
+          "paragraflar": [
+            "<strong>Yağmurdan sonra artıyorsa:</strong> Cephe, çatı veya bitişik bina ile aradaki derz daha olasıdır.",
+            "<strong>Hava kuruyken de büyüyorsa:</strong> Su veya gider hattı kontrol edilmelidir.",
+            "<strong>Kışın köşelerde ve dolap arkasında çıkıyorsa:</strong> Yoğuşma olabilir; havalandırma ve ısı yalıtımı incelenir.",
+            "<strong>Yalnızca su kullanınca çıkıyorsa:</strong> Gider bağlantısı veya banyo yalıtımı önceliklidir."
+          ]
+        },
+        {
+          "baslik": "Binanız yandakine bitişikse.",
+          "paragraflar": [
+            "Ortak duvarda çıkan nemin kaynağı komşu binada olabilir. Kendi sayacınız su kullanılmadığında duruyorsa bu ihtimal güçlenir. Kontrol için yan binanın yöneticisiyle konuşmanız gerekebilir; bulguyu ona da gösterebiliriz.",
+            "Faturanız da arttıysa önce <a href=\"su-faturasi-yuksek-geldi.html\">evde sayaç testini</a> yapın. Sonucu telefonda söylemeniz kontrolü kısaltır."
+          ]
+        }
       ]
     },
     {
       "tip": "bolge",
       "dosya": "yenibosna-su-kacagi-tespiti.html",
-      "baslik": "Yenibosna Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
-      "aciklama": "Yenibosna'da ev ve iş yerlerinde termal kamera ve akustik cihazla kırmadan su kaçağı tespiti. 7/24 · 0541 373 00 69.",
+      "baslik": "Yenibosna Su Kaçağı Tespiti: Ev, Ofis, Dükkân | Tespit Pro",
+      "aciklama": "Yenibosna'da ev, ofis ve dükkânlarda kırmadan su kaçağı tespiti. Asma tavandan damlayan su ve mesai dışı kontrol. 7/24: 0541 373 00 69.",
       "h1": "Yenibosna su kaçağı tespiti",
       "heroBaslik": "Yenibosna'da<br><em>su kaçağı tespiti.</em>",
-      "giris": "Yenibosna, merkezimiz Şirinevler'in hemen yanında. Ev, ofis ve dükkânlarda kaçağın yerini kırmadan buluyor, yalnızca o noktayı açıyoruz.",
+      "giris": "Yenibosna, merkezimiz Şirinevler'in hemen yanında. Ev, ofis ve dükkânlarda kaçağın yerini kırmadan arıyor, onarım gerekiyorsa yalnızca o noktayı açıyoruz.",
       "heroFoto": "termal-duvar",
       "heroAlt": "Duvar dibinde termal kamerayla ölçüm",
       "bolge": "Yenibosna",
@@ -201,13 +285,30 @@
           "Ofiste asma tavandan su damlıyor, ne yapmalıyım?",
           "Damlayan yerin altındaki elektronik cihazları kaldırın ve o bölgenin elektriğini güvenli bir yerden kapatın. Su klima giderinden, üst kattan veya borudan geliyor olabilir; kaynağı cihazla ayırırız."
         ]
+      ],
+      "bolumlerEk": [
+        {
+          "baslik": "Asma tavandan su damlıyorsa.",
+          "paragraflar": [
+            "Asma tavanın üstünde temiz su borusu, klima gideri, yangın hattı ve üst katın gideri yan yana olabilir. Klima çalışırken damlayıp kapalıyken kuruyorsa önce klima gideri düşünülür. Klimadan bağımsız sürüyorsa boru hatlarına bakılır.",
+            "Şişen paneli kendiniz delmeyin; üstünde su birikmiş ve elektrik kablosu ıslanmış olabilir."
+          ]
+        },
+        {
+          "baslik": "İş yerinde kontrol öncesi.",
+          "paragraflar": [
+            "<strong>Saat:</strong> Akustik dinleme sessizlik ister. Makineler ve müzik kapalıyken, yani mesai dışında çalışmak daha elverişlidir.",
+            "<strong>İzin:</strong> Bina yönetiminden tesisat şaftına ve üst kata giriş izni alın.",
+            "<strong>Vana:</strong> İş yerinizin suyunu tek başına kesen vananın yerini öğrenin. Böylece kontrol sırasında komşu iş yerlerinin suyu kesilmez."
+          ]
+        }
       ]
     },
     {
       "tip": "bolge",
       "dosya": "bagcilar-su-kacagi-tespiti.html",
-      "baslik": "Bağcılar Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
-      "aciklama": "Bağcılar'da termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
+      "baslik": "Bağcılar Su Kaçağı Bulma ve Tespit: Ev, Atölye | Tespit Pro",
+      "aciklama": "Güneşli, Kirazlı, Mahmutbey ve tüm Bağcılar'da zemin altı hatlarda kırmadan su kaçağı bulma ve noktasal onarım. 7/24: 0541 373 00 69.",
       "h1": "Bağcılar su kaçağı tespiti",
       "heroBaslik": "Bağcılar'da<br><em>su kaçağı tespiti.</em>",
       "giris": "Bağcılar'da kaçağın yerini termal kamera ve akustik dinlemeyle buluyor, yalnızca o noktayı açıyoruz. Şirinevler'den çıkıyoruz; gece ve hafta sonu da arayabilirsiniz.",
@@ -239,15 +340,32 @@
         ],
         [
           "Zemin altındaki boruda kaçak kırmadan bulunur mu?",
-          "Çoğu durumda evet. Akustik cihazla ses zeminin üstünden dinlenir ve nokta daraltılır. Onarım için yalnızca o bölge açılır."
+          "Çoğu durumda evet. Akustik cihazla ses zeminin üstünden dinlenir ve nokta daraltılır. Borunun derinliği ve çevredeki gürültü sonucu etkiler."
         ]
+      ],
+      "bolumlerEk": [
+        {
+          "baslik": "Zemin altındaki uzun hatta kaçak nasıl aranır?",
+          "paragraflar": [
+            "<strong>Hattı bölümlere ayırma:</strong> Ara vanalar sırayla kapatılır. Hangi bölüm kapanınca sayaç duruyorsa arama o bölüme iner.",
+            "<strong>Dinleme:</strong> Borunun geçtiği çizgi boyunca birkaç noktada dinleme yapılır; sesin en güçlü olduğu yer aranır.",
+            "<strong>Doğrulama:</strong> Kalın beton, derin boru veya düşük basınç sesi zayıflatabilir. Sonuç kesin değilse bunu söylüyor, ikinci bir yöntemle kontrol ediyoruz."
+          ]
+        },
+        {
+          "baslik": "Dükkân ve atölyede kapanış testi.",
+          "paragraflar": [
+            "Akşam çıkarken sayacın fotoğrafını çekin, sabah su açılmadan yeniden çekin. Gece boyunca soğutma, arıtma veya otomatik doldurma gibi su kullanan bir cihaz çalışmadıysa ve rakam değiştiyse hattı kontrol ettirmek gerekir.",
+            "Tıkanan gider ayrı bir sorundur; <a href=\"tikaniklik-acma-kamerali-gider-goruntuleme.html\">kameralı gider görüntüleme</a> sayfasında anlattık."
+          ]
+        }
       ]
     },
     {
       "tip": "bolge",
       "dosya": "bakirkoy-su-kacagi-tespiti.html",
-      "baslik": "Bakırköy Su Kaçağı Tespiti | Kırmadan, 7/24 · Tespit Pro",
-      "aciklama": "Bakırköy'de termal kamera ve akustik cihazla kırmadan su kaçağı tespiti, noktasal onarım. 7/24 · 0541 373 00 69.",
+      "baslik": "Bakırköy Su Kaçağı Tespiti ve Tıkanıklık Açma | Tespit Pro",
+      "aciklama": "Bakırköy'de çok katlı bloklarda kırmadan su kaçağı tespiti, kolon hattı kontrolü ve tıkanıklık açma. 7/24: 0541 373 00 69.",
       "h1": "Bakırköy su kaçağı tespiti",
       "heroBaslik": "Bakırköy'de<br><em>su kaçağı tespiti.</em>",
       "giris": "Bakırköy'de kaçağın yerini termal kamera ve akustik dinlemeyle buluyor, yalnızca o noktayı açıyoruz. Şirinevler'den çıkıyoruz; gece ve hafta sonu da arayabilirsiniz.",
@@ -279,8 +397,29 @@
         ],
         [
           "Kaçak ortak kolon hattındaysa ne oluyor?",
-          "Kaynağı gösteriyor ve apartman yönetimine anlatıyoruz. Ortak hattın onarımı için yönetimin onayı gerekir."
+          "Kaynağı gösteriyor ve apartman yönetimine anlatıyoruz. Ortak hattın onarımı için yönetimin onayı gerekir. Onay çıkana kadar etkilenen kolonun vanasını kapatmak zararı azaltır."
         ]
+      ],
+      "bolumlerEk": [
+        {
+          "baslik": "Çok katlı blokta kat kat ayırma.",
+          "paragraflar": [
+            "Kontrole suyun göründüğü en üst kattan başlıyoruz. Onun üstündeki dairenin vanası kapatılır, değişim izlenir, sonra bir üst kata geçilir. Böylece ilgisiz daireler açılmadan elenir.",
+            "Birden fazla kat aynı düşey hizada ıslanıyorsa ortak kolon veya gider hattı öne çıkar. Tek katta kalıyorsa o katın üstündeki daire önceliklidir."
+          ]
+        },
+        {
+          "baslik": "Yönetim için kısa kontrol listesi.",
+          "paragraflar": [
+            "Etkilenen dairelerin listesi ve ilk görülme tarihleri, kolon vanalarının yeri, su kesintisi için dairelere duyuru, şaft ve teknik oda anahtarı. Bunlar hazırsa kontrol tek ziyarette ilerleyebilir."
+          ]
+        },
+        {
+          "baslik": "Kaçak değil, tıkanıklıksa.",
+          "paragraflar": [
+            "Alt katlarda gider geri tepiyorsa sorun basınçlı su değil, tıkanan pis su hattıdır. Bakırköy'e <a href=\"tikaniklik-acma-kamerali-gider-goruntuleme.html\">tıkanıklık açma ve kameralı gider görüntüleme</a> için de geliyoruz."
+          ]
+        }
       ]
     },
     {
@@ -333,6 +472,16 @@
         [
           "Doğalgaz tesisatı yapıyor musunuz?",
           "Doğalgaz tesisatı yalnızca yetkili ve sertifikalı firmalarca yapılabilir. Biz su, gider ve kalorifer hatlarıyla ilgileniyoruz. Gaz kokusu alırsanız bulunduğunuz yerden çıkıp 187'yi arayın."
+        ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "bahcelievler-su-kacagi-tespiti.html",
+          "Bahçelievler'de su kaçağı tespiti"
         ]
       ]
     },
@@ -394,6 +543,16 @@
           "Sigorta su kaçağı hasarını karşılar mı?",
           "Poliçenize bağlıdır. Konut sigortalarında bu konu genellikle \"dahili su\" teminatı altında yer alır. Onarıma başlamadan önce sigortanızı arayın ve ıslanan yerlerin fotoğrafını çekin."
         ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "sirinevler-su-kacagi-tespiti.html",
+          "Şirinevler'de apartmanda alt kata su iniyorsa"
+        ]
       ]
     },
     {
@@ -440,6 +599,16 @@
           "Kontrolden önce ne yapmalıyım?",
           "Mümkünse ısıtmayı açık bırakın, çünkü termal kamera sıcaklık farkını görür. Kombinin basıncının ne kadar sürede düştüğünü not etmeniz de işimizi kolaylaştırır."
         ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "ornek-isler.html",
+          "Termal kamerayla bulunan zemin altı kaçak örneği"
+        ]
       ]
     },
     {
@@ -484,6 +653,16 @@
         [
           "Gider borusuna kamerayla bakılabilir mi?",
           "Evet. Boru içi kamerayla tıkanıklığın yeri, kırık ve çökmeler görülebilir."
+        ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "bakirkoy-su-kacagi-tespiti.html",
+          "Bakırköy'de çok katlı bloklarda kontrol"
         ]
       ]
     },
@@ -533,13 +712,23 @@
           "Kaçağın yerini kırmadan bulabilir misiniz?",
           "Çoğu durumda evet. Akustik dinleme ve termal kamerayla yerini belirliyor, onarım için yalnızca o noktayı açıyoruz."
         ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "bagcilar-su-kacagi-tespiti.html",
+          "Bağcılar'da dükkân ve atölye için kapanış testi"
+        ]
       ]
     },
     {
       "tip": "hizmet",
       "dosya": "su-kacagi-tespiti-fiyati.html",
       "baslik": "Su Kaçağı Tespiti Ne Kadar? Fiyatı Ne Belirler · Tespit Pro",
-      "aciklama": "Su kaçağı tespiti fiyatı hattın türüne, alanın büyüklüğüne ve onarıma göre değişir. Belirtiyi anlatın, ücreti telefonda öğrenin: 0541 373 00 69.",
+      "aciklama": "Su kaçağı tespiti fiyatını hattın türü, alan ve onarım belirler. Servis, tespit, onarım ve kaplama için teklifte sorulacak sorular: 0541 373 00 69.",
       "h1": "Su kaçağı tespiti fiyatı",
       "heroBaslik": "Su kaçağı tespiti<br><em>ne kadar?</em>",
       "giris": "Fiyat, kaçağın hangi hatta olduğuna ve taranacak alanın büyüklüğüne göre değişir. Belirtiyi telefonda anlatın veya WhatsApp'tan fotoğraf gönderin; ücreti gelmeden önce konuşalım.",
@@ -561,6 +750,18 @@
           ]
         },
         {
+          "baslik": "Teklif alırken kalem kalem sorun.",
+          "paragraflar": [
+            "<strong>Servis:</strong> Adrese gelmenin ayrı bir ücreti var mı?",
+            "<strong>Tespit:</strong> Ücret hangi hatları ve kaç odayı kapsıyor? Hangi cihazlar dahil?",
+            "<strong>Kaçak bulunamazsa:</strong> Yine ücret alınıyor mu, ne kadar?",
+            "<strong>Onarım:</strong> Malzeme ve işçilik dahil mi? Tutar tespitten sonra mı kesinleşiyor?",
+            "<strong>Kaplama:</strong> Fayans, şap, sıva veya boya kime ait?",
+            "<strong>Gece ve hafta sonu:</strong> Saat farkı var mı?",
+            "Cevapları WhatsApp'tan yazılı isteyin. Bu sayfada tutar vermiyoruz, çünkü hattı ve alanı bilmeden verilen rakam yanıltıcı olur. Aynı soruları bize de sorun."
+          ]
+        },
+        {
           "baslik": "Aramadan önce neyi hazırlamalı?",
           "paragraflar": [
             "Belirtinin ne zaman başladığını, hangi katta ve odada görüldüğünü not edin. Bütün musluklar kapalıyken sayacın dönüp dönmediğine bakın. Kombi kullanıyorsanız basıncının düşüp düşmediğini söyleyin. Bu üç bilgi, telefonda daha gerçekçi bir fiyat verilmesini sağlar."
@@ -574,11 +775,17 @@
         ],
         [
           "Tespit ve tamir ücreti aynı mı?",
-          "Hayır, ikisi ayrı işlerdir. Önce kaçağın yeri bulunur ve size gösterilir. Onarım sizin onayınızla yapılır."
+          "Hayır, ikisi ayrı işlerdir. Önce kaçağın yeri aranır ve size gösterilir. Onarım ayrıca konuşulur ve sizin onayınızla yapılır."
         ],
         [
           "Su kaçağı tespiti nasıl yapılır?",
           "Sıcak su ve ısıtma hatları termal kamerayla taranır, basınçlı borular akustik cihazla dinlenir, giderlere kamerayla bakılır. Yer kesinleşince yalnızca o nokta açılır."
+        ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-firmasi-nasil-secilir.html",
+          "Firma seçerken sorulacak yedi soru"
         ]
       ]
     },
@@ -634,7 +841,7 @@
       "tip": "hizmet",
       "dosya": "su-kacagi-firmasi-nasil-secilir.html",
       "baslik": "Su Kaçağı Firması Nasıl Seçilir? 7 Soru · Tespit Pro",
-      "aciklama": "Güvenilir su kaçağı tespit firması seçerken sorulacak 7 soru: cihaz, yazılı fiyat, garanti, yorumlar ve onarım.",
+      "aciklama": "Su kaçağı tespit firması seçerken sorulacak 7 soru: hangi cihazlar kullanılıyor, fiyata ne dahil, kaçak bulunamazsa ne oluyor, garanti var mı?",
       "h1": "Su kaçağı firması nasıl seçilir?",
       "heroBaslik": "Güvenilir firma<br><em>nasıl seçilir?</em>",
       "giris": "Kimi ararsanız arayın, işe başlamadan önce bu soruları sorun. Cevap alamıyorsanız başka bir firmaya da danışın.",
@@ -674,13 +881,24 @@
           "En ucuz firmayı seçmek doğru mu?",
           "Tek başına değil. Yeri yanlış bulunan kaçak ikinci kez kırma demektir. Fiyatı, neyin dahil olduğuyla birlikte karşılaştırın."
         ]
-      ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "ornek-isler.html",
+          "Örnek işlerimiz"
+        ]
+      ],
+      "makale": true
     },
     {
       "tip": "kurum",
       "dosya": "ornek-isler.html",
       "baslik": "Örnek İşler: Su Kaçağı Nasıl Bulundu? · Tespit Pro",
-      "aciklama": "Gerçek işlerden örnekler: zemin altındaki boru kaçağı, alt kata inen su, yüksek fatura ve bina girişi kaçağı.",
+      "aciklama": "Su kaçağı tespitinden örnekler: videosuyla zemin altındaki boru kaçağı; müşteri yorumlarından alt kata inen su, yüksek fatura ve bina girişi.",
       "h1": "Örnek işler",
       "heroBaslik": "Gerçek işler,<br><em>gerçek sonuçlar.</em>",
       "giris": "Bir örneği videosuyla, diğerlerini müşterilerimizin Google yorumlarına dayanarak anlatıyoruz.",
@@ -757,6 +975,16 @@
           "Gömme rezervuar su kaçırıyorsa duvar kırılır mı?",
           "Çoğu parça, kumanda panelinin arkasındaki açıklıktan değiştirilebilir. Sorun duvar içindeki boru bağlantısındaysa o nokta açılır."
         ]
+      ],
+      "ilgili": [
+        [
+          "su-kacagi-tespiti-fiyati.html",
+          "Fiyatı ne belirler?"
+        ],
+        [
+          "bahcelievler-su-kacagi-tespiti.html",
+          "Bahçelievler'de daire içi mi, ortak hat mı?"
+        ]
       ]
     },
     {
@@ -775,22 +1003,23 @@
       "sade": true,
       "bolumler": [
         {
-          "baslik": "Talep formu",
+          "baslik": "Talep formu ve mesaj paneli",
           "paragraflar": [
-            "Forma yazdığınız bilgiler sitemizde saklanmaz. Gönder dediğinizde bilgiler WhatsApp mesajına aktarılır ve mesajı siz gönderirsiniz."
+            "Forma veya mesaj paneline yazdıklarınız sitemizde saklanmaz ve bize kendiliğinden ulaşmaz. Düğmeye bastığınızda metin WhatsApp'ta taslak olarak açılır; göndermeye siz karar verirsiniz. Gönderdiğiniz mesaj WhatsApp'ın kendi koşullarına tabidir."
           ]
         },
         {
           "baslik": "Ziyaret ölçümü",
           "paragraflar": [
-            "İzin verirseniz Google Analytics ile sayfa ziyaretlerini, arama ve WhatsApp düğmesi tıklamalarını ölçeriz. Google bunun için tarayıcınıza çerez bırakır. İzin vermezseniz Google Analytics hiç yüklenmez ve site aynı şekilde çalışır.",
+            "İzin verirseniz Google Analytics ile sayfa ziyaretlerini ve şu eylemleri ölçeriz: telefon düğmesine, WhatsApp düğmesine basma ve formdan ya da panelden mesaj taslağı açma. Eylemle birlikte sayfa adresi, düğmenin sayfadaki yeri, sayfanın bölgesi ve hizmeti gönderilir. Yazdığınız ad, telefon ve mesaj Analytics'e gönderilmez.",
+            "Google bunun için tarayıcınıza _ga ile başlayan çerezler bırakır. İzin vermezseniz Google Analytics yüklenmez; arama, WhatsApp ve form aynı şekilde çalışır. İzninizi geri çekerseniz ölçüm durur ve bu çerezler silinir. Seçiminiz tarayıcınızda “cerezIzni” adıyla saklanır.",
             "<button class=\"btn btn-hayalet\" type=\"button\" id=\"izinDegistir\">Çerez iznimi değiştir</button>"
           ]
         },
         {
           "baslik": "Diğer hizmetler",
           "paragraflar": [
-            "Sayfalardaki harita Google Haritalar'dan, yazı tipleri Google Fonts'tan yüklenir. Bu hizmetler bağlantı sırasında IP adresinizi görür."
+            "Yazı tipleri Google Fonts'tan, ana sayfadaki harita Google Haritalar'dan yüklenir. Bu hizmetler bağlantı sırasında IP adresinizi görür; harita kendi çerezlerini kullanabilir. Site GitHub Pages üzerinde barındırılır; GitHub güvenlik amacıyla ziyaretçi IP adreslerini kaydedebilir."
           ]
         },
         {
@@ -837,7 +1066,7 @@
     {
       "foto": "akustik-banyo",
       "baslik": "Kırmadan<br><em>su kaçağı tespiti.</em>",
-      "metin": "Su kaçağını termal kamera ve akustik dinlemeyle kırmadan buluyor, yalnızca o noktayı açıp onarıyoruz. Gece gündüz, haftanın her günü.",
+      "metin": "Kaçağın yerini termal kamera ve akustik dinlemeyle kırmadan arıyoruz. Onarım gerekiyorsa onayınızla yalnızca o noktayı açıyoruz. Haftanın 7 günü 24 saat.",
       "alt": "Tespit Pro ekibi banyoda akustik dinleme cihazıyla su kaçağı arıyor",
       "sekme": "AKUSTİK",
       "etiket": "AKUSTİK DİNLEME"
@@ -845,7 +1074,7 @@
     {
       "foto": "termal-balkon",
       "baslik": "Önce <em>buluyoruz,</em><br>sonra açıyoruz.",
-      "metin": "Termal kamerayla duvar ve zemindeki ısı izini takip ediyoruz. Kaçağın noktası kesinleşmeden hiçbir yeri kırmıyoruz.",
+      "metin": "Termal kamerayla duvar ve zemindeki ısı izini takip ediyoruz. Kaçağın yeri belirlenmeden kırmaya başlamıyoruz.",
       "alt": "Ekip üyesi balkonda termal kamerayla tesisatı tarıyor",
       "sekme": "TERMAL",
       "etiket": "TERMAL TARAMA"
@@ -868,34 +1097,34 @@
     }
   ],
   "belirtiler": {
-    "baslik": "Bu belirtilerden biri varsa kaçak büyümeden arayın.",
-    "giris": "Gizli kaçak her gün hem faturanıza hem binanıza zarar verir. Erken tespit, küçük bir noktasal onarım demektir.",
+    "baslik": "Bu belirtilerden biri varsa hattı kontrol ettirin.",
+    "giris": "Belirti tek başına teşhis değildir; kaynağı hat kontrolü gösterir. Erken bulunan kaçak çoğu zaman daha küçük bir onarımla çözülür.",
     "maddeler": [
       {
         "baslik": "Su faturası sebepsiz yükseldi",
-        "metin": "Bütün musluklar kapalıyken sayaç dönüyorsa hatta gizli kaçak vardır.",
-        "teshis": "Akustik dinleme"
+        "metin": "Su kullanan tüm cihazlar kapalıyken sayaç ilerliyorsa görünmeyen bir tüketim veya kaçak olabilir. Kaynağı belirlemek için hattı kontrol etmek gerekir.",
+        "teshis": "Sayaç testi, basınçlı hat"
       },
       {
         "baslik": "Alt kata su iniyor",
-        "metin": "Komşunun tavanında leke veya damlama; kaynak çoğu zaman banyo, mutfak ya da kombi hattıdır.",
-        "teshis": "Termal kamera"
+        "metin": "Kaynak temiz su borusu, gider, ısıtma hattı veya banyo yalıtımı olabilir. Her biri farklı yöntemle kontrol edilir.",
+        "teshis": "Suyun hangi hattan geldiği"
       },
       {
         "baslik": "Duvarda nem, kabarma, küf",
-        "metin": "Boya kabarması, sürekli ıslak süpürgelik veya küf kokusu tesisattan sızıntıya işaret eder.",
-        "teshis": "Termal kamera"
+        "metin": "Tesisat sızıntısının yanında cepheden giren su veya yoğuşma da aynı izi bırakabilir.",
+        "teshis": "Tesisat mı, yalıtım mı"
       },
       {
         "baslik": "Su basıncı düştü",
-        "metin": "Basıncın aniden zayıflaması ya da kombinin sık su istemesi kaçak belirtisi olabilir.",
-        "teshis": "Kameralı inceleme"
+        "metin": "Şebeke, vana, filtre veya hat kaynaklı olabilir. Kombinin sık su istemesi ayrı bir konudur; ısıtma hattı ve kombi parçaları birlikte değerlendirilir.",
+        "teshis": "Şebeke, vana ve hat"
       }
     ]
   },
   "yontem": {
     "baslik": "Kaçağı nasıl<br>kırmadan buluyoruz?",
-    "giris": "Tahminle fayans kırmıyoruz. Birden çok yöntemi birlikte kullanıp kaçağın yerini kesinleştiriyor, sonra açıyoruz.",
+    "giris": "Tahminle fayans kırmıyoruz. Hattın türüne göre bir veya birkaç yöntem kullanıyor, yeri belirledikten sonra açıyoruz.",
     "maddeler": [
       {
         "foto": "termal-duvar",
@@ -910,15 +1139,15 @@
         "alt": "Kulaklıklı akustik cihazla banyoda kaçak sesi dinleniyor"
       },
       {
-        "foto": "termal-ekran",
+        "foto": "kamerali-gider",
         "baslik": "Kameralı inceleme",
-        "metin": "Gerekirse gider ve borulara kamerayla bakıyor, kırığı ve sızıntıyı ekranda size de gösteriyoruz.",
-        "alt": "Termal kamera ekranında kaçak bölgesi görülüyor"
+        "metin": "Gider borusunun içine kamerayla bakıyor, tıkanıklığı, kırığı ve çökmeyi ekranda size de gösteriyoruz.",
+        "alt": "Banyo giderine boru içi görüntüleme kamerası sokuluyor"
       },
       {
         "foto": "noktasal-acma",
         "baslik": "Noktasal onarım",
-        "metin": "Kaçağın yeri kesinleşince yalnızca o noktayı açıp onarıyoruz; bütün banyo ya da mutfak kırılmıyor.",
+        "metin": "Yer belirlenince, onayınızla o noktayı açıp onarıyoruz. Boru gömülüyse onarım için küçük de olsa bir açma gerekir.",
         "alt": "Zeminde yalnızca kaçak noktası açılmış, boru onarımı"
       }
     ]
@@ -1042,15 +1271,15 @@
   "sssOrtak": [
     [
       "Su kaçağı olduğunu nasıl anlarım?",
-      "En sık işaretler: su faturasının sebepsiz yükselmesi, bütün musluklar kapalıyken sayacın dönmesi, alt kata su inmesi, duvarda veya zeminde nem, kabarma ve küf lekesi."
+      "En sık işaretler: su faturasının sebepsiz yükselmesi, su kullanılmadığı hâlde sayacın ilerlemesi, alt kata su inmesi, duvarda veya zeminde nem, kabarma ve küf lekesi. Bunlar belirtidir; kaynağı kontrol gösterir."
     ],
     [
       "Kırmadan tespit nasıl yapılıyor?",
-      "Termal kamerayla duvar ve zemindeki ısı farkını, akustik dinleme cihazıyla borudaki kaçağın sesini takip ediyoruz; gerekirse gider ve borulara kamerayla bakıyoruz. Kaçağın noktası kesinleşmeden hiçbir yeri kırmıyoruz."
+      "Termal kamerayla duvar ve zemindeki ısı farkını, akustik dinleme cihazıyla basınçlı borudaki sesi takip ediyoruz; giderlere kamerayla bakıyoruz. Yöntem hatta göre seçilir. Kırmadan tespit çoğu durumda mümkündür, ancak her kaçak aynı yöntemle bulunmaz."
     ],
     [
-      "Onarım için ne kadar yer açılıyor?",
-      "Yalnızca kaçağın olduğu nokta açılıyor. Bütün banyoyu veya mutfağı kırmak gerekmiyor; onarımdan sonra alanı temiz bırakıyoruz."
+      "Tespit kırmadan yapılıyorsa onarım da kırmadan mı?",
+      "Hayır, ikisi farklıdır. Boru duvarın veya zeminin içindeyse onarım için o noktanın açılması gerekir. Amaç bütün banyoyu değil, yalnızca gereken yeri açmaktır. Sorun yalıtımdaysa daha geniş bir çalışma gerekebilir."
     ],
     [
       "Gece ya da hafta sonu geliyor musunuz?",
@@ -1078,9 +1307,13 @@
       "svg": "<svg viewBox=\"0 0 240 150\" aria-hidden=\"true\"><rect x=\"10\" y=\"10\" width=\"220\" height=\"130\" rx=\"18\" fill=\"#13315C\"/><circle cx=\"120\" cy=\"80\" r=\"46\" fill=\"none\" stroke=\"#F26B1D\" stroke-width=\"6\"/><path d=\"M120 80 L150 60\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"80\" r=\"5\" fill=\"#fff\"/></svg>",
       "alt": "Sayaç ve kadran çizimi",
       "paragraflar": [
-        "Evde su kullanan hiçbir musluk, duş, kombi ya da makine açık değilken su sayacının küçük göstergesi (kadranı) dönüyorsa, tesisatta bir yerde su kaçıyor olabilir.",
+        "Evde su kullanan hiçbir musluk, duş, kombi ya da makine açık değilken su sayacı ilerliyorsa görünmeyen bir tüketim veya kaçak olabilir. Damlatan bir rezervuar da aynı sonucu verir.",
         "Testi yapmak için bütün musluklar kapalı olmalı ve birkaç dakika kimse su kullanmamalı. Sayaç bu sürede dönmeye devam ediyorsa kaçak olasılığı yüksektir. Sayaç durduysa ilk test temiz; yine de belirtiler sürüyorsa uzman kontrolü gerekir.",
         "Bu test kaçağın yerini göstermez; yalnızca var olduğuna dair bir işarettir. Yeri bulmak için termal kamera, akustik dinleme ve gerekirse kameralı inceleme kullanılır."
+      ],
+      "ilgili": [
+        "su-faturasi-yuksek-geldi.html",
+        "Su faturası yüksek geldiyse adım adım kontrol"
       ]
     },
     {
@@ -1093,6 +1326,10 @@
         "Alt katta tavandan su damlıyorsa ya da leke büyüyorsa önce suyun geldiği yerden ana vanayı kapatmak, sızıntının sürmesini durdurur.",
         "Ardından elektrikli cihazları ve prizleri ıslak alanlardan uzak tutun. Komşunuzla konuşup kendi dairenizde hangi musluk, banyo ya da kombi hattının çevresinde ıslaklık olduğuna birlikte bakabilirsiniz.",
         "Kaynağı kestirmeye çalışıp duvar ya da fayans kırmak yerine, sızıntının yerini cihazla tespit ettirmek daha az hasar verir. Bizi aradığınızda belirtileri ve hangi katta ne görüldüğünü anlatmanız yeterli."
+      ],
+      "ilgili": [
+        "alt-kata-su-sizintisi-tespiti.html",
+        "Alt kata su sızıntısı tespiti"
       ]
     },
     {
@@ -1105,6 +1342,10 @@
         "Termal kamera, duvar ve zemin yüzeyinin sıcaklık dağılımını görüntüler. Su borusunun üzerindeki yüzey çevresinden farklı ısınır ya da soğur; bu fark ekranda renk olarak görünür.",
         "Ancak termal görüntü her zaman kesin cevap vermez. Güneş ışığı, ısıtma sistemleri ve yapı malzemesi görüntüyü etkileyebilir. Bu yüzden termal taramayı tek başına değil, diğer yöntemlerle birlikte değerlendiriyoruz.",
         "Ekranı müşteriyle birlikte izleyip görüntünün ne anlama geldiğini yerinde açıklıyoruz."
+      ],
+      "ilgili": [
+        "yerden-isitma-kalorifer-kacak-tespiti.html",
+        "Yerden ısıtma ve kalorifer hattında kaçak tespiti"
       ]
     },
     {
@@ -1117,6 +1358,10 @@
         "Basınç altındaki suyun küçük bir delikten sızarken çıkardığı ses boru boyunca yayılır. Akustik dinleme cihazı bu sesi yakalar ve kaçağın en güçlü olduğu bölgeye doğru daraltmamızı sağlar.",
         "Ortam gürültüsü, komşu daire ve diğer tesisat sesleri dinlemeyi zorlaştırabilir. Bu nedenle sessiz bir zamanı seçmek ve ölçümü birkaç noktada tekrarlamak önemlidir.",
         "Akustik dinleme tek başına kaçağın noktasını kesinleştirmez; termal kamera ve gerekirse kameralı inceleme ile birlikte kullanılır."
+      ],
+      "ilgili": [
+        "banyo-su-kacagi-tespiti.html",
+        "Banyoda su kaçağı tespiti"
       ]
     },
     {
@@ -1129,6 +1374,10 @@
         "Kaçağın tahminen olduğu yere açılan her delik, hem kırım hem de yeniden sıva, boya ve fayans işi getirir. Yanlış noktaya açılırsa masraf iki kez ödenir.",
         "Önce bulup sonra açmak, yalnızca kaçağın olduğu noktanın açılmasını sağlar. Kalan alan olduğu gibi kalır ve onarımdan sonra temizlenir.",
         "Bu yaklaşım her arızada geçerli değildir; kaçağın yeri çok geniş bir alandaysa ya da boru hasarlıysa daha büyük bir müdahale gerekebilir. Bunu tespitten sonra açıkça anlatıyoruz."
+      ],
+      "ilgili": [
+        "su-kacagi-tespiti-fiyati.html",
+        "Tespit ve onarım fiyatını ne belirler?"
       ]
     },
     {
@@ -1138,9 +1387,13 @@
       "svg": "<svg viewBox=\"0 0 240 150\" aria-hidden=\"true\"><rect x=\"30\" y=\"20\" width=\"180\" height=\"110\" rx=\"10\" fill=\"#E4DED5\"/><path d=\"M120 40c-12 18-18 28-18 38a18 18 0 0 0 36 0c0-10-6-20-18-38z\" fill=\"#1D4473\"/><path d=\"M60 118h120\" stroke=\"#F26B1D\" stroke-width=\"5\" stroke-dasharray=\"8 8\"/></svg>",
       "alt": "Duvarda sızıntı damlası çizimi",
       "paragraflar": [
-        "Sızan su duvar içinde nemlenme, boya kabarması, sıva dökülmesi ve küf oluşumuna yol açabilir. Nem kuruyana kadar yapı malzemesinin dayanımı da azalır.",
+        "Sızan su duvar içinde nemlenme, boya kabarması, sıva dökülmesi ve küf oluşumuna yol açabilir. Uzun süren nem yapı malzemesine de zarar verebilir.",
         "Alt katta ya da ortak alanda oluşan zarar, komşularla anlaşmazlık ve ortak gider tartışması doğurabilir. Bu nedenle kaynağın erken bulunması hem binanıza hem ilişkilerinize iyi gelir.",
         "Kaçak kendi kendine kapanmaz; belirti görüldüğünde kontrol ettirmek, geciktirmekten çoğu zaman daha az masraflıdır."
+      ],
+      "ilgili": [
+        "ornek-isler.html",
+        "Örnek işler"
       ]
     }
   ],

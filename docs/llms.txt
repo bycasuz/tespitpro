@@ -27,19 +27,61 @@ Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcıl
 
 ## Sık sorulanlar
 ### Su kaçağı olduğunu nasıl anlarım?
-En sık işaretler: su faturasının sebepsiz yükselmesi, bütün musluklar kapalıyken sayacın dönmesi, alt kata su inmesi, duvarda veya zeminde nem, kabarma ve küf lekesi.
+En sık işaretler: su faturasının sebepsiz yükselmesi, su kullanılmadığı hâlde sayacın ilerlemesi, alt kata su inmesi, duvarda veya zeminde nem, kabarma ve küf lekesi. Bunlar belirtidir; kaynağı kontrol gösterir.
 
 ### Kırmadan tespit nasıl yapılıyor?
-Termal kamerayla duvar ve zemindeki ısı farkını, akustik dinleme cihazıyla borudaki kaçağın sesini takip ediyoruz; gerekirse gider ve borulara kamerayla bakıyoruz. Kaçağın noktası kesinleşmeden hiçbir yeri kırmıyoruz.
+Termal kamerayla duvar ve zemindeki ısı farkını, akustik dinleme cihazıyla basınçlı borudaki sesi takip ediyoruz; giderlere kamerayla bakıyoruz. Yöntem hatta göre seçilir. Kırmadan tespit çoğu durumda mümkündür, ancak her kaçak aynı yöntemle bulunmaz.
 
-### Onarım için ne kadar yer açılıyor?
-Yalnızca kaçağın olduğu nokta açılıyor. Bütün banyoyu veya mutfağı kırmak gerekmiyor; onarımdan sonra alanı temiz bırakıyoruz.
+### Tespit kırmadan yapılıyorsa onarım da kırmadan mı?
+Hayır, ikisi farklıdır. Boru duvarın veya zeminin içindeyse onarım için o noktanın açılması gerekir. Amaç bütün banyoyu değil, yalnızca gereken yeri açmaktır. Sorun yalıtımdaysa daha geniş bir çalışma gerekebilir.
 
 ### Gece ya da hafta sonu geliyor musunuz?
 Evet, haftanın 7 günü 24 saat çalışıyoruz. Alt kata su iniyorsa önce ana vanayı kapatın, sonra bizi arayın.
 
 ### Tespitten sonra tamiri de siz mi yapıyorsunuz?
 Evet. Kaçağın yerini size gösteriyoruz; onayınızla aynı ekip onarımı yapıyor.
+
+### Bahçelievler'e ne kadar sürede geliyorsunuz?
+Merkezimiz ilçenin içinde, Şirinevler'de. Süre trafiğe ve o anki işe göre değişir; telefonda net bir saat söyleriz.
+
+### Ortak hattaki kaçağın ücretini kim öder?
+Genellikle ortak hat apartmanın, daire içi hat o dairenin gideri olarak değerlendirilir. Kesin durum yönetim planınıza ve arızanın nedenine bağlıdır.
+
+### Tespitten sonra tıkanıklık veya boru onarımı da yapıyor musunuz?
+Evet. Noktasal boru onarımı, tıkanıklık açma ve kameralı gider görüntüleme de yapıyoruz. Her birinin ücretini ayrı sorun.
+
+### Şirinevler'de acil durumda gelir misiniz?
+Evet, haftanın 7 günü 24 saat arayabilirsiniz. Alt kata su iniyorsa önce ana vanayı kapatın. Geliş saatini telefonda söyleriz.
+
+### Üst komşum evde yok, alt kattan kontrol yapılabilir mi?
+Alt daireden ön inceleme yapılabilir, ancak suyun hangi hattan geldiğini ayırmak için genellikle üst daireye de girmek gerekir. Su akmaya devam ediyorsa yöneticinize haber verip dairenin suyunun kapatılmasını isteyin.
+
+### Merkeze gelip görüşebilir miyim?
+İş müşterinin adresinde yapılır. Yeşilbağ Sokak'a uğramak isterseniz gelmeden önce 0541 373 00 69 numarasını arayın.
+
+### Esenler'e de geliyor musunuz?
+Evet, Esenler'in tüm mahallelerine geliyoruz. Şirinevler'den çıkıyoruz; saati telefonda kesinleştiriyoruz.
+
+### Kaçak çıkmazsa ne olur?
+Kaynağın tesisat olmadığı anlaşılırsa bunu söyleriz; o durumda çatı, cephe veya yalıtım ustası gerekir. Bu durumda ücret alınıp alınmadığını randevudan önce telefonda sorun.
+
+### Yenibosna'ya ne kadar sürede gelirsiniz?
+Şirinevler'den çıkıyoruz, yani yakınız. Kesin süre trafiğe ve o anki işe bağlıdır; aradığınızda söyleriz.
+
+### Ofiste asma tavandan su damlıyor, ne yapmalıyım?
+Damlayan yerin altındaki elektronik cihazları kaldırın ve o bölgenin elektriğini güvenli bir yerden kapatın. Su klima giderinden, üst kattan veya borudan geliyor olabilir; kaynağı cihazla ayırırız.
+
+### Bağcılar'da iş yerine de geliyor musunuz?
+Evet. Dükkân, atölye ve ofislerde mesai dışında da tespit yapıyoruz.
+
+### Zemin altındaki boruda kaçak kırmadan bulunur mu?
+Çoğu durumda evet. Akustik cihazla ses zeminin üstünden dinlenir ve nokta daraltılır. Borunun derinliği ve çevredeki gürültü sonucu etkiler.
+
+### Bakırköy'e hangi saatlerde geliyorsunuz?
+Haftanın 7 günü 24 saat arayabilirsiniz. Geliş süresi trafiğe göre değişir, telefonda söyleriz: 0541 373 00 69.
+
+### Kaçak ortak kolon hattındaysa ne oluyor?
+Kaynağı gösteriyor ve apartman yönetimine anlatıyoruz. Ortak hattın onarımı için yönetimin onayı gerekir. Onay çıkana kadar etkilenen kolonun vanasını kapatmak zararı azaltır.
 
 ### Şirinevler'de şu an açık tesisatçı var mı?
 Evet, haftanın 7 günü 24 saat ulaşabilirsiniz. Telefon ve WhatsApp: 0541 373 00 69.
@@ -102,7 +144,7 @@ Evet. Su zemin altına, toprağa veya gidere sızıyor olabilir. Bu tür gizli k
 Tek bir sabit fiyat yoktur; hattın türüne, alanın büyüklüğüne ve onarım gerekip gerekmediğine göre değişir. Belirtiyi anlatmanız için 0541 373 00 69 numarasını arayabilirsiniz.
 
 ### Tespit ve tamir ücreti aynı mı?
-Hayır, ikisi ayrı işlerdir. Önce kaçağın yeri bulunur ve size gösterilir. Onarım sizin onayınızla yapılır.
+Hayır, ikisi ayrı işlerdir. Önce kaçağın yeri aranır ve size gösterilir. Onarım ayrıca konuşulur ve sizin onayınızla yapılır.
 
 ### Su kaçağı tespiti nasıl yapılır?
 Sıcak su ve ısıtma hatları termal kamerayla taranır, basınçlı borular akustik cihazla dinlenir, giderlere kamerayla bakılır. Yer kesinleşince yalnızca o nokta açılır.
