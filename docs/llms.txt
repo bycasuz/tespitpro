@@ -23,7 +23,7 @@ Diğer yazımlar: TespitPro, Tespit Pro. Araç arıza tespit cihazı (OBD) satan
 - Sıhhi tesisat tamiri
 
 ## Hizmet bölgeleri
-Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar, Küçükçekmece, İstanbul Avrupa Yakası (İstanbul)
+Bahçelievler, Şirinevler, Esenler, Yenibosna, Güngören, Bakırköy, Bağcılar, Küçükçekmece, Kocasinan, Siyavuşpaşa, Soğanlı, İstanbul Avrupa Yakası (İstanbul)
 
 ## Sık sorulanlar
 ### Su kaçağı olduğunu nasıl anlarım?
@@ -116,6 +116,12 @@ Haftanın 7 günü 24 saat 0541 373 00 69 numarasından arayabilir veya WhatsApp
 ### Hangi cihazları kullanıyorsunuz?
 Termal kamera, akustik dinleme cihazı ve boru içi görüntüleme kamerası kullanıyoruz.
 
+### Bahçelievler'de su kaçağı için hangi firmayı aramalıyım?
+Bahçelievler'de bu işi yapan birçok firma var. Yukarıdaki soruları birkaçına sorup karşılaştırın. Biz Şirinevler merkezliyiz, 7 gün 24 saat 0541 373 00 69 numarasından ulaşabilirsiniz.
+
+### En ucuz firmayı seçmek doğru mu?
+Tek başına değil. Yeri yanlış bulunan kaçak ikinci kez kırma demektir. Fiyatı, neyin dahil olduğuyla birlikte karşılaştırın.
+
 ### Banyoda su kaçağı fayans kırmadan bulunur mu?
 Çoğu durumda evet. Basınçlı borular dinlenir, sıcak su hattı termal kamerayla taranır, gidere kamerayla bakılır. Onarım için yalnızca kaçağın olduğu nokta açılır.
 
@@ -130,6 +136,7 @@ Yalnızca su derzlerden geçiyorsa çözer. Kaçak borudaysa derz yenilemek soru
 - [Bahçelievler su kaçağı tespiti](https://tespitprosukacagi.com.tr/bahcelievler-su-kacagi-tespiti.html)
 - [Şirinevler su kaçağı tespiti](https://tespitprosukacagi.com.tr/sirinevler-su-kacagi-tespiti.html)
 - [Esenler su kaçağı tespiti](https://tespitprosukacagi.com.tr/esenler-su-kacagi-tespiti.html)
+- [Yenibosna su kaçağı tespiti](https://tespitprosukacagi.com.tr/yenibosna-su-kacagi-tespiti.html)
 - [Bağcılar su kaçağı tespiti](https://tespitprosukacagi.com.tr/bagcilar-su-kacagi-tespiti.html)
 - [Bakırköy su kaçağı tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)
 - [Bahçelievler ve Şirinevler tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
@@ -139,6 +146,8 @@ Yalnızca su derzlerden geçiyorsa çözer. Kaçak borudaysa derz yenilemek soru
 - [Su faturası yüksek geldi, kaçak var mı?](https://tespitprosukacagi.com.tr/su-faturasi-yuksek-geldi.html)
 - [Su kaçağı tespiti fiyatı](https://tespitprosukacagi.com.tr/su-kacagi-tespiti-fiyati.html)
 - [Tespit Pro su kaçağı tespiti hakkında](https://tespitprosukacagi.com.tr/hakkimizda.html)
+- [Su kaçağı firması nasıl seçilir?](https://tespitprosukacagi.com.tr/su-kacagi-firmasi-nasil-secilir.html)
+- [Örnek işler](https://tespitprosukacagi.com.tr/ornek-isler.html)
 - [Banyo su kaçağı tespiti](https://tespitprosukacagi.com.tr/banyo-su-kacagi-tespiti.html)
 - [Gizlilik ve çerezler](https://tespitprosukacagi.com.tr/gizlilik.html)
 - [İletişim](https://tespitprosukacagi.com.tr/iletisim.html)

@@ -332,7 +332,7 @@ if(sb){
 const alt = () => `</main>
 <footer class="alt-bilgi"><div class="kap">
 <div><a class="logo" href="index.html">${IK.logo}<span>Tespit<b>pro</b></span></a><p>Kırmadan su kaçağı tespiti ve noktasal onarım.<br>${ADRES}</p><p style="margin-top:10px"><a href="tel:${TEL}">${TEL_GOR}</a> · Her gün 24 saat</p></div>
-<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
+<div><h3>Hizmetler</h3><ul>${HIZMETLER.map((h) => `<li><a href="${h.dosya}">${h.h1}</a></li>`).join("")}<li><a href="ornek-isler.html">Örnek işler</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="gizlilik.html">Gizlilik ve çerezler</a></li></ul></div>
 <div><h3>Bölgeler</h3><ul>${J.bolgeler.filter((b) => b.sayfa).map((b) => `<li><a href="${b.sayfa}">${b.ad} su kaçağı tespiti</a></li>`).join("")}<li><a href="su-kacagi-rehberi.html">Su kaçağı rehberi</a></li></ul></div>
 <div><h3>Google</h3><ul><li><a href="${MAPS}">Haritalar'da yol tarifi</a></li><li><a href="${MAPS}">Google yorumları (${puanY()} ★)</a></li><li><a href="${YORUM_YAZ}">Yorum yazın</a></li></ul></div>
 <p class="telif">© ${new Date().getFullYear()} Tespit Pro. Fotoğraflar Tespit Pro'ya aittir. <span class="imza">Site tasarım: <a href="https://www.erenkoybilgisayar.com.tr/">Erenköy Bilgisayar Teknik Servis</a></span></p>
@@ -350,7 +350,7 @@ ${OLCUM}
 </body></html>`;
 
 const bolgeMetni = (ad, paragraflar, mahalleler) => `<section class="bolum" aria-labelledby="m-bas"><div class="kap">
-<div class="bolum-bas"><h2 id="m-bas">${ad}'de su kaçağı tespiti.</h2></div>
+<div class="bolum-bas"><h2 id="m-bas">${ad}'${/ı|a|o|u/.test(ad.match(/[aeıioöuü](?=[^aeıioöuü]*$)/i)[0].toLowerCase()) ? "da" : "de"} su kaçağı tespiti.</h2></div>
 <div class="metin">${paragraflar.map((p) => `<p>${p}</p>`).join("")}<div class="mahalleler">${mahalleler.map((m) => `<span>${m}</span>`).join("")}</div></div>
 </div></section>`;
 
@@ -360,11 +360,11 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   if (rehber) s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: ham.h1, description: ham.aciklama, image: SITE + "img/termal-ekran-1600.webp", mainEntityOfPage: SITE + ham.dosya, publisher: { "@type": "Organization", name: F.ad, logo: { "@type": "ImageObject", url: SITE + "logo.svg" } } })}</script>`;
   if (ham.tip === "hizmet") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Service", name: ham.h1, serviceType: ham.hizmet, description: ham.aciklama, url: SITE + ham.dosya, provider: { "@id": SITE + "#isletme" }, areaServed: F.alanlar.map((n) => ({ "@type": "Place", name: n + ", İstanbul" })) })}</script>`;
   if (ham.tip === "kurum") s.ekSema = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "AboutPage", name: ham.h1, url: SITE + ham.dosya, about: { "@id": SITE + "#isletme" } })}</script>`;
-  if (ham.tip === "ana") s.ekSema = videoSema;
-  s.govde = () => s.sade ? hizmetMetni(s) : s.bolumler ? hizmetMetni(s) + (s.sss.length ? sss(s.sss) : "") + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
+  if (ham.tip === "ana" || ham.medya) s.ekSema = videoSema;
+  s.govde = () => s.sade ? hizmetMetni(s) : s.bolumler ? hizmetMetni(s) + (s.sss.length ? sss(s.sss) : "") + (s.medya ? medya : "") + (s.tip === "kurum" ? yorumlar() : "") + hizmetler(s.dosya) + talepFormu() + kapanis : s.tip === "ana"
     ? belirtiler + kisaca + hizmetler() + yontemler + surec + galeri + medya + rehberKart() + yorumlar() + kimlere + bolgeler + sss(SSS_ORTAK) + talepFormu() + kapanis
     : rehber ? rehberSayfasi(s)
-    : bolgeMetni(s.bolge, s.paragraflar, s.mahalleler) + belirtiler + yontemler + yorumlar() + hizmetler() + sss(s.sss) + talepFormu() + kapanis;
+    : bolgeMetni(s.bolge, s.paragraflar, s.mahalleler) + (s.bolumlerEk ? hizmetMetni({ bolumler: s.bolumlerEk }) : "") + belirtiler + yontemler + yorumlar() + hizmetler() + sss(s.sss) + talepFormu() + kapanis;
   return s;
 });
 
@@ -391,7 +391,7 @@ const SAYFALAR = [...J.sayfalar, J.rehberSayfa].map((ham) => {
   const EK = (J.ekSayfalar || []).filter((x) => fs.existsSync(path.join(CIKIS, x.dosya)));
   const HEPSI = [...SAYFALAR, ...EK];
   fs.writeFileSync(path.join(CIKIS, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${HEPSI.map((s) => `<url><loc>${SITE}${s.dosya === "index.html" ? "" : s.dosya}</loc><lastmod>${bugun}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\n\n# Yapay zekâ asistanları ve arama botları\n${["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","Bingbot","YandexBot"].map((b) => "User-agent: " + b).join("\n")}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+  fs.writeFileSync(path.join(CIKIS, "robots.txt"), `User-agent: *\nAllow: /\n\n# Yapay zekâ asistanları ve arama botları\n${["Googlebot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","Bingbot","YandexBot"].map((b) => "User-agent: " + b).join("\n")}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
   fs.writeFileSync(path.join(CIKIS, "llms.txt"), `# ${F.ad}\n\n> ${F.tanitim}\n\nDiğer yazımlar: ${F.digerAd.join(", ")}. Araç arıza tespit cihazı (OBD) satan aynı adlı markayla ilgisi yoktur.\n\n## İletişim\n- Telefon: ${TEL_GOR}\n- Adres: ${ADRES}\n- Çalışma saatleri: her gün 24 saat\n- Google Haritalar: ${MAPS}\n\n## Hizmetler\n${F.hizmetler.map((h) => "- " + h).join("\n")}\n\n## Hizmet bölgeleri\n${F.alanlar.join(", ")} (İstanbul)\n\n## Sık sorulanlar\n${[...SSS_ORTAK, ...J.sayfalar.filter((x) => x.bolumler).flatMap((x) => x.sssEk)].map(([q, a]) => `### ${q}\n${a}`).join("\n\n")}\n\n## Sayfalar\n${HEPSI.map((s) => `- [${s.h1}](${SITE}${s.dosya === "index.html" ? "" : s.dosya})`).join("\n")}\n`);
   fs.writeFileSync(path.join(CIKIS, ".nojekyll"), "");
   fs.writeFileSync(path.join(CIKIS, INDEXNOW + ".txt"), INDEXNOW);
