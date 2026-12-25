@@ -206,6 +206,11 @@ const SEKMELER = [
     el("p", {}, "Yorum metni sayısı: " + ((G.yorumlar || []).length) + " · Çekilme: " + (G.cekildi || "-")),
     el("p", { style: "margin-top:10px" }, "Google verisi her derlemede tazelenir. Yeniden çekmek için derleyin."),
     el("button", { class: "dugme", type: "button", style: "margin-top:10px", onclick: () => derle(true) }, "Google'dan yenile (derle)"))]],
+  ["botlar", "Arama ve YZ botları", () => [baslik("Arama motoru ve yapay zekâ botları"),
+    el("div", { class: "blok" }, el("p", {}, "Bu listedeki botlara robots.txt içinde açık izin verilir. Listede olmayan botlar da engellenmez. Değişiklikten sonra derleyip yayınlayın."), metinListe("Bot", D.firma.botlar)),
+    el("div", { class: "blok" }, el("h3", {}, "Bing ve Yandex'e bildir"), el("p", {}, "Yayındaki tüm sayfaları IndexNow ile bildirir. Siteyi yayınladıktan sonra kullanın. Google bu yöntemi kullanmaz."),
+      el("button", { class: "dugme ana", type: "button", style: "margin-top:10px", onclick: bildir }, "Şimdi bildir")),
+    el("pre", { id: "cikti", "aria-live": "polite" }, "")]],
   ["yayin", "Yayınla", () => [baslik("Derle, önizle, yayınla"), el("div", { class: "blok" },
     el("p", {}, "Derle: değişiklikler varsa önce kaydedilir, sonra site yeniden üretilir."),
     el("div", { class: "satir-ust", style: "margin-top:10px" },
@@ -287,6 +292,12 @@ async function derle(googleYenile) {
   if (googleYenile) { aktif = "google"; }
   const f = $("#onizleme"); if (f) f.src = "/onizleme/index.html?v=" + Date.now();
   render();
+}
+async function bildir() {
+  $("#cikti").textContent = "Gönderiliyor…";
+  const j = await (await fetch("/api/bildir", { method: "POST" })).json();
+  $("#cikti").textContent = j.cikti;
+  bilgi(j.ok ? "Bildirildi" : "Bildirilemedi", !j.ok);
 }
 async function yayinla() {
   if (kirli && !(await kaydet())) return;

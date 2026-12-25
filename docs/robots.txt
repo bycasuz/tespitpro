@@ -3,6 +3,14 @@ Allow: /
 
 # Yapay zekâ asistanları ve arama botları
 User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+User-agent: GoogleOther
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Bingbot
+User-agent: AdIdxBot
+User-agent: MicrosoftPreview
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -11,11 +19,21 @@ User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
-User-agent: Google-Extended
 User-agent: Applebot
 User-agent: Applebot-Extended
-User-agent: Bingbot
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: FacebookExternalHit
+User-agent: Amazonbot
+User-agent: DuckDuckBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: YouBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: PetalBot
 User-agent: YandexBot
+User-agent: YandexAdditional
 Allow: /
 
 Sitemap: https://tespitprosukacagi.com.tr/sitemap.xml

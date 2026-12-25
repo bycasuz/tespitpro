@@ -67,6 +67,10 @@ async function api(req, res, yol) {
     const sonuc = await calistir(process.execPath, [path.join(KOK, "uret.js")], KOK);
     return yanit(res, 200, { ok: sonuc.kod === 0, cikti: sonuc.cikti });
   }
+  if (yol === "/api/bildir" && req.method === "POST") {
+    const sonuc = await calistir(process.execPath, [path.join(KOK, "indexnow.js"), "--hepsi"], KOK);
+    return yanit(res, 200, { ok: sonuc.kod === 0, cikti: sonuc.cikti });
+  }
   if (yol === "/api/yayinla" && req.method === "POST") {
     const uzak = await calistir("git", ["remote"], KOK);
     if (!uzak.cikti) return yanit(res, 200, { ok: false, mesaj: "yayın adresi ayarlı değil" });
