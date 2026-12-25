@@ -38,11 +38,11 @@ Evet, haftanın 7 günü 24 saat çalışıyoruz. Alt kata su iniyorsa önce ana
 Evet. Kaçağın yerini size gösteriyoruz; onayınızla aynı ekip onarımı yapıyor.
 
 ## Sayfalar
-- [Kırmadan su kaçağı tespiti](https://bycasuz.github.io/tespitpro/)
-- [Bahçelievler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/bahcelievler-su-kacagi-tespiti.html)
-- [Şirinevler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/sirinevler-su-kacagi-tespiti.html)
-- [Esenler su kaçağı tespiti](https://bycasuz.github.io/tespitpro/esenler-su-kacagi-tespiti.html)
-- [Su kaçağı rehberi](https://bycasuz.github.io/tespitpro/su-kacagi-rehberi.html)
-- [Bahçelievler ve Şirinevler Tesisatçı](https://bycasuz.github.io/tespitpro/tesisatci.html)
-- [Bakırköy Su Kaçağı Tespiti](https://bycasuz.github.io/tespitpro/bakirkoy-su-kacagi-tespiti.html)
-- [Bağcılar Su Kaçağı Tespiti](https://bycasuz.github.io/tespitpro/bagcilar-su-kacagi-tespiti.html)
+- [Kırmadan su kaçağı tespiti](https://tespitprosukacagi.com.tr/)
+- [Bahçelievler su kaçağı tespiti](https://tespitprosukacagi.com.tr/bahcelievler-su-kacagi-tespiti.html)
+- [Şirinevler su kaçağı tespiti](https://tespitprosukacagi.com.tr/sirinevler-su-kacagi-tespiti.html)
+- [Esenler su kaçağı tespiti](https://tespitprosukacagi.com.tr/esenler-su-kacagi-tespiti.html)
+- [Su kaçağı rehberi](https://tespitprosukacagi.com.tr/su-kacagi-rehberi.html)
+- [Bahçelievler ve Şirinevler Tesisatçı](https://tespitprosukacagi.com.tr/tesisatci.html)
+- [Bakırköy Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bakirkoy-su-kacagi-tespiti.html)
+- [Bağcılar Su Kaçağı Tespiti](https://tespitprosukacagi.com.tr/bagcilar-su-kacagi-tespiti.html)
